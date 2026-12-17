@@ -1,6 +1,28 @@
 {
  "ads": [
   {
+   "id": "bedtime-simulator",
+   "title": "Bedtime simulator",
+   "type": "Simulator vlog ad",
+   "kind": "ugc",
+   "hook": "Imagine finally getting into bed after a long day, but you no longer have the ability to switch your brain off.",
+   "about": "A late night vlog that puts you inside a racing brain: 3D stickers land wherever her eyes flick, static noise builds until her voice is buried, then a hard cut to silence. Later, each ingredient of a sleep supplement clicks a sticker off, one by one.",
+   "date": "2026-12-11",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "media/watch/bedtime-simulator__main.mp4",
+     "prev": "media/prev/bedtime-simulator__main.mp4",
+     "poster": "media/poster/bedtime-simulator__main.jpg",
+     "length": 88.0
+    }
+   ]
+  },
+  {
    "id": "liver-clay",
    "title": "Liver supplement ad",
    "type": "Claymation VO ad",
