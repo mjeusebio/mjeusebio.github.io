@@ -1,6 +1,343 @@
 {
  "ads": [
   {
+   "id": "skeleton-timeline",
+   "title": "The 30 day skeleton song",
+   "type": "3D song ad",
+   "kind": "song",
+   "hook": "",
+   "about": "A country song sung over a 3D skeleton woman, one scene for every sung phrase, with karaoke captions. The body stays the same and the sung intro swaps, so each hook is its own opening.",
+   "date": "2026-12-22",
+   "switch": "Intro",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Intro 1",
+     "watch": "/portfolio-media/watch/skeleton-timeline__h1.mp4",
+     "prev": "/portfolio-media/prev/skeleton-timeline__h1.mp4",
+     "poster": "/portfolio-media/poster/skeleton-timeline__h1.jpg",
+     "length": 103.4
+    },
+    {
+     "key": "h2",
+     "label": "Intro 2",
+     "watch": "/portfolio-media/watch/skeleton-timeline__h2.mp4",
+     "prev": "/portfolio-media/prev/skeleton-timeline__h2.mp4",
+     "poster": "/portfolio-media/poster/skeleton-timeline__h2.jpg",
+     "length": 117.7
+    }
+   ],
+   "scene": "/portfolio-media/scene/skeleton-timeline.jpg"
+  },
+  {
+   "id": "hand-arthritis",
+   "title": "What your knuckles are telling you",
+   "type": "Practitioner VSL",
+   "kind": "vsl",
+   "hook": "",
+   "about": "An AI practitioner talks through hand arthritis from a moving inset, over b roll and 3D medical shots. One body tested with four hooks.",
+   "date": "2026-12-18",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "/portfolio-media/watch/hand-arthritis__h1.mp4",
+     "prev": "/portfolio-media/prev/hand-arthritis__h1.mp4",
+     "poster": "/portfolio-media/poster/hand-arthritis__h1.jpg",
+     "length": 113.9
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "/portfolio-media/watch/hand-arthritis__h2.mp4",
+     "prev": "/portfolio-media/prev/hand-arthritis__h2.mp4",
+     "poster": "/portfolio-media/poster/hand-arthritis__h2.jpg",
+     "length": 108.6
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "/portfolio-media/watch/hand-arthritis__h3.mp4",
+     "prev": "/portfolio-media/prev/hand-arthritis__h3.mp4",
+     "poster": "/portfolio-media/poster/hand-arthritis__h3.jpg",
+     "length": 107.9
+    },
+    {
+     "key": "h4",
+     "label": "Hook 4",
+     "watch": "/portfolio-media/watch/hand-arthritis__h4.mp4",
+     "prev": "/portfolio-media/prev/hand-arthritis__h4.mp4",
+     "poster": "/portfolio-media/poster/hand-arthritis__h4.jpg",
+     "length": 110.0
+    }
+   ]
+  },
+  {
+   "id": "paper-ben",
+   "title": "Why only when panic kicks in?",
+   "type": "Paper cut out animation",
+   "kind": "motion",
+   "hook": "Ben, do the dishes.",
+   "about": "An orange paper man lies on the sofa while his white paper family nags him in speech slips. The whole collage is animated in code.",
+   "date": "2026-12-18",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/paper-ben__main.mp4",
+     "prev": "/portfolio-media/prev/paper-ben__main.mp4",
+     "poster": "/portfolio-media/poster/paper-ben__main.jpg",
+     "length": 71.8
+    }
+   ],
+   "scene": "/portfolio-media/scene/paper-ben.jpg"
+  },
+  {
+   "id": "photo-quiz",
+   "title": "Which photo is me at 40?",
+   "type": "UGC beauty ad",
+   "kind": "ugc",
+   "hook": "One of these photos is me at 40.",
+   "about": "Two photos under a five second countdown, then a handheld selfie with the answer.",
+   "date": "2026-12-18",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/photo-quiz__main.mp4",
+     "prev": "/portfolio-media/prev/photo-quiz__main.mp4",
+     "poster": "/portfolio-media/poster/photo-quiz__main.jpg",
+     "length": 31.5
+    }
+   ]
+  },
+  {
+   "id": "seawall",
+   "title": "The stranger on the seawall",
+   "type": "AI drama ad",
+   "kind": "drama",
+   "hook": "2027 is literally less than a month away.",
+   "about": "A three person drama before sunrise. Two friends promise next year is their year, and an older stranger on the wall asks how the last promise went. Three consistent actors, real back and forth dialogue and one continuous location.",
+   "date": "2026-12-17",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/seawall__main.mp4",
+     "prev": "/portfolio-media/prev/seawall__main.mp4",
+     "poster": "/portfolio-media/poster/seawall__main.jpg",
+     "length": 204.0
+    }
+   ],
+   "scene": "/portfolio-media/scene/seawall.jpg"
+  },
+  {
+   "id": "listen-body",
+   "title": "Listen to your body",
+   "type": "One take selfie rant",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A comedy selfie rant from the sofa that plays as a single take.",
+   "date": "2026-12-17",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/listen-body__main.mp4",
+     "prev": "/portfolio-media/prev/listen-body__main.mp4",
+     "poster": "/portfolio-media/poster/listen-body__main.jpg",
+     "length": 63.2
+    }
+   ]
+  },
+  {
+   "id": "dopamine-tiers",
+   "title": "Ranking my dopamine sources",
+   "type": "Tier list ad",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A kitchen table talk where each prop goes to the lens, then thunks into its row on a tier board.",
+   "date": "2026-12-17",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/dopamine-tiers__main.mp4",
+     "prev": "/portfolio-media/prev/dopamine-tiers__main.mp4",
+     "poster": "/portfolio-media/poster/dopamine-tiers__main.jpg",
+     "length": 74.8
+    }
+   ]
+  },
+  {
+   "id": "actually-take",
+   "title": "What do you actually take?",
+   "type": "Selfie explainer",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A friend's question turns into the why, in three steps, with a tracker that fills in as she talks.",
+   "date": "2026-12-17",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/actually-take__main.mp4",
+     "prev": "/portfolio-media/prev/actually-take__main.mp4",
+     "poster": "/portfolio-media/poster/actually-take__main.jpg",
+     "length": 60.0
+    }
+   ]
+  },
+  {
+   "id": "everything-nothing",
+   "title": "Everything and nothing",
+   "type": "Talking head with photo cards",
+   "kind": "ugc",
+   "hook": "I want to do everything, and so I do nothing.",
+   "about": "A locked off talk from the edge of the bed, with photo cards popping up above her head.",
+   "date": "2026-12-17",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/everything-nothing__main.mp4",
+     "prev": "/portfolio-media/prev/everything-nothing__main.mp4",
+     "poster": "/portfolio-media/poster/everything-nothing__main.jpg",
+     "length": 73.0
+    }
+   ]
+  },
+  {
+   "id": "knee-root-cause",
+   "title": "Before you book the surgery",
+   "type": "Voice over VSL",
+   "kind": "vsl",
+   "hook": "",
+   "about": "A serious four minute voice over ad built from X rays, operating room scenes and 3D joint animation. Written for one worried viewer and tested with eight hooks, three shown here.",
+   "date": "2026-12-14",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "/portfolio-media/watch/knee-root-cause__h1.mp4",
+     "prev": "/portfolio-media/prev/knee-root-cause__h1.mp4",
+     "poster": "/portfolio-media/poster/knee-root-cause__h1.jpg",
+     "length": 271.2
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "/portfolio-media/watch/knee-root-cause__h2.mp4",
+     "prev": "/portfolio-media/prev/knee-root-cause__h2.mp4",
+     "poster": "/portfolio-media/poster/knee-root-cause__h2.jpg",
+     "length": 267.8
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "/portfolio-media/watch/knee-root-cause__h3.mp4",
+     "prev": "/portfolio-media/prev/knee-root-cause__h3.mp4",
+     "poster": "/portfolio-media/poster/knee-root-cause__h3.jpg",
+     "length": 265.2
+    }
+   ]
+  },
+  {
+   "id": "january-gym",
+   "title": "For everyone starting in January",
+   "type": "Split screen talk",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A photo for every line on top, and a guy with a mic clipped to a dinner fork below.",
+   "date": "2026-12-14",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/january-gym__main.mp4",
+     "prev": "/portfolio-media/prev/january-gym__main.mp4",
+     "poster": "/portfolio-media/poster/january-gym__main.jpg",
+     "length": 78.0
+    }
+   ]
+  },
+  {
+   "id": "zero-motivation",
+   "title": "Zero motivation",
+   "type": "Sofa rant",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A close, low selfie rant after work that turns on itself halfway through.",
+   "date": "2026-12-14",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/zero-motivation__main.mp4",
+     "prev": "/portfolio-media/prev/zero-motivation__main.mp4",
+     "poster": "/portfolio-media/poster/zero-motivation__main.jpg",
+     "length": 64.7
+    }
+   ]
+  },
+  {
+   "id": "new-year",
+   "title": "New year, new me",
+   "type": "Meme skit ad",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A gym front desk skit that freezes mid scene and turns into a gym vlog.",
+   "date": "2026-12-14",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/new-year__main.mp4",
+     "prev": "/portfolio-media/prev/new-year__main.mp4",
+     "poster": "/portfolio-media/poster/new-year__main.jpg",
+     "length": 79.8
+    }
+   ]
+  },
+  {
    "id": "bedtime-simulator",
    "title": "Bedtime simulator",
    "type": "Simulator vlog ad",
@@ -19,6 +356,991 @@
      "prev": "media/prev/bedtime-simulator__main.mp4",
      "poster": "media/poster/bedtime-simulator__main.jpg",
      "length": 88.0
+    }
+   ],
+   "scene": "/portfolio-media/scene/bedtime-simulator.jpg"
+  },
+  {
+   "id": "night-shift",
+   "title": "One night shift, one pair of socks",
+   "type": "Pixar style story ad",
+   "kind": "3d",
+   "hook": "11 PM to 7 AM. One night shift.",
+   "about": "Nicole, a night shift nurse, gets through twelve hours in the wrong socks. Red time cards, black and white flashbacks where only the socks glow, and code built graphics. Five hooks were made, three shown here.",
+   "date": "2026-12-11",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "/portfolio-media/watch/night-shift__h1.mp4",
+     "prev": "/portfolio-media/prev/night-shift__h1.mp4",
+     "poster": "/portfolio-media/poster/night-shift__h1.jpg",
+     "length": 127.8
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "/portfolio-media/watch/night-shift__h2.mp4",
+     "prev": "/portfolio-media/prev/night-shift__h2.mp4",
+     "poster": "/portfolio-media/poster/night-shift__h2.jpg",
+     "length": 127.0
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "/portfolio-media/watch/night-shift__h3.mp4",
+     "prev": "/portfolio-media/prev/night-shift__h3.mp4",
+     "poster": "/portfolio-media/poster/night-shift__h3.jpg",
+     "length": 127.9
+    }
+   ],
+   "scene": "/portfolio-media/scene/night-shift.jpg"
+  },
+  {
+   "id": "crochet",
+   "title": "The crochet doll explainer",
+   "type": "Crochet style 3D ad",
+   "kind": "3d",
+   "hook": "",
+   "about": "A whole cast made of yarn explains a hard topic softly: crochet organs, hormones with faces and a calendar that ticks itself off. One body tested with four hooks.",
+   "date": "2026-12-11",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "/portfolio-media/watch/crochet__h1.mp4",
+     "prev": "/portfolio-media/prev/crochet__h1.mp4",
+     "poster": "/portfolio-media/poster/crochet__h1.jpg",
+     "length": 112.9
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "/portfolio-media/watch/crochet__h2.mp4",
+     "prev": "/portfolio-media/prev/crochet__h2.mp4",
+     "poster": "/portfolio-media/poster/crochet__h2.jpg",
+     "length": 113.1
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "/portfolio-media/watch/crochet__h3.mp4",
+     "prev": "/portfolio-media/prev/crochet__h3.mp4",
+     "poster": "/portfolio-media/poster/crochet__h3.jpg",
+     "length": 111.8
+    },
+    {
+     "key": "h4",
+     "label": "Hook 4",
+     "watch": "/portfolio-media/watch/crochet__h4.mp4",
+     "prev": "/portfolio-media/prev/crochet__h4.mp4",
+     "poster": "/portfolio-media/poster/crochet__h4.jpg",
+     "length": 113.3
+    }
+   ],
+   "scene": "/portfolio-media/scene/crochet.jpg"
+  },
+  {
+   "id": "doodle-3am",
+   "title": "Awake till 3am",
+   "type": "Doodle explainer",
+   "kind": "motion",
+   "hook": "",
+   "about": "A round doodle character can't find the off switch at night. Hand drawn lines that wobble on every frame.",
+   "date": "2026-12-11",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/doodle-3am__main.mp4",
+     "prev": "/portfolio-media/prev/doodle-3am__main.mp4",
+     "poster": "/portfolio-media/poster/doodle-3am__main.jpg",
+     "length": 88.5
+    }
+   ]
+  },
+  {
+   "id": "bed-rant",
+   "title": "The 11:52 PM rant",
+   "type": "Bed selfie rant",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A late night rant into the phone, then a hard cut to one week later.",
+   "date": "2026-12-11",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/bed-rant__main.mp4",
+     "prev": "/portfolio-media/prev/bed-rant__main.mp4",
+     "poster": "/portfolio-media/poster/bed-rant__main.jpg",
+     "length": 92.3
+    }
+   ]
+  },
+  {
+   "id": "conference",
+   "title": "What I learned at the conference",
+   "type": "Event selfie ad",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A phone selfie from a busy conference floor, handout in hand.",
+   "date": "2026-12-11",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/conference__main.mp4",
+     "prev": "/portfolio-media/prev/conference__main.mp4",
+     "poster": "/portfolio-media/poster/conference__main.jpg",
+     "length": 74.4
+    }
+   ]
+  },
+  {
+   "id": "which-mum",
+   "title": "Which mum are you?",
+   "type": "Sofa selfie ad",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A fast single take talk from a white sofa.",
+   "date": "2026-12-09",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/which-mum__main.mp4",
+     "prev": "/portfolio-media/prev/which-mum__main.mp4",
+     "poster": "/portfolio-media/poster/which-mum__main.jpg",
+     "length": 68.6
+    }
+   ]
+  },
+  {
+   "id": "same-24",
+   "title": "The same 24 hours",
+   "type": "Talking head with live chart",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A day bar fills block by block while she counts out her 24 hours.",
+   "date": "2026-12-09",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/same-24__main.mp4",
+     "prev": "/portfolio-media/prev/same-24__main.mp4",
+     "poster": "/portfolio-media/poster/same-24__main.jpg",
+     "length": 76.0
+    }
+   ]
+  },
+  {
+   "id": "two-shifts",
+   "title": "Two full shifts",
+   "type": "Car selfie ad",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A mum films herself in the parked car before she goes inside for the second shift.",
+   "date": "2026-12-09",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/two-shifts__main.mp4",
+     "prev": "/portfolio-media/prev/two-shifts__main.mp4",
+     "poster": "/portfolio-media/poster/two-shifts__main.jpg",
+     "length": 65.9
+    }
+   ]
+  },
+  {
+   "id": "cant-skip",
+   "title": "The list you can't skip",
+   "type": "Vlog b roll ad",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A working mum's night, one unskippable job at a time, over day in the life vlog shots.",
+   "date": "2026-12-08",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/cant-skip__main.mp4",
+     "prev": "/portfolio-media/prev/cant-skip__main.mp4",
+     "poster": "/portfolio-media/poster/cant-skip__main.jpg",
+     "length": 65.9
+    }
+   ]
+  },
+  {
+   "id": "year-he-stayed",
+   "title": "The year he stayed",
+   "type": "AI drama ad",
+   "kind": "drama",
+   "hook": "",
+   "about": "A drama ad for a couples' memory book. A wife looks back on the year she fell apart and the husband who stayed, played like scenes from a film.",
+   "date": "2026-12-07",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/year-he-stayed__main.mp4",
+     "prev": "/portfolio-media/prev/year-he-stayed__main.mp4",
+     "poster": "/portfolio-media/poster/year-he-stayed__main.jpg",
+     "length": 68.1
+    }
+   ]
+  },
+  {
+   "id": "canceled-date",
+   "title": "The canceled date",
+   "type": "AI drama ad",
+   "kind": "drama",
+   "hook": "",
+   "about": "A drama ad for a couples' memory book. A husband tells his wife the restaurant canceled, and the evening goes somewhere better.",
+   "date": "2026-12-07",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/canceled-date__main.mp4",
+     "prev": "/portfolio-media/prev/canceled-date__main.mp4",
+     "poster": "/portfolio-media/poster/canceled-date__main.jpg",
+     "length": 73.8
+    }
+   ],
+   "scene": "/portfolio-media/scene/canceled-date.jpg"
+  },
+  {
+   "id": "edge-back",
+   "title": "Jake gets his edge back",
+   "type": "3D mini drama",
+   "kind": "drama",
+   "hook": "",
+   "about": "A three minute 3D animated mini drama. Jake loses his girlfriend, his focus and his job, hits bottom, then builds himself back. It opens on a social post and plays in short scenes.",
+   "date": "2026-12-05",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/edge-back__main.mp4",
+     "prev": "/portfolio-media/prev/edge-back__main.mp4",
+     "poster": "/portfolio-media/poster/edge-back__main.jpg",
+     "length": 186.1
+    }
+   ],
+   "scene": "/portfolio-media/scene/edge-back.jpg"
+  },
+  {
+   "id": "doodle-dopamine",
+   "title": "Cheap dopamine, drawn",
+   "type": "Line doodle animation",
+   "kind": "motion",
+   "hook": "",
+   "about": "A day of doom scrolling told in black line drawings, with a male and a female voice version.",
+   "date": "2026-12-03",
+   "switch": "Voice",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "m",
+     "label": "Male voice",
+     "watch": "/portfolio-media/watch/doodle-dopamine__m.mp4",
+     "prev": "/portfolio-media/prev/doodle-dopamine__m.mp4",
+     "poster": "/portfolio-media/poster/doodle-dopamine__m.jpg",
+     "length": 37.6
+    },
+    {
+     "key": "f",
+     "label": "Female voice",
+     "watch": "/portfolio-media/watch/doodle-dopamine__f.mp4",
+     "prev": "/portfolio-media/prev/doodle-dopamine__f.mp4",
+     "poster": "/portfolio-media/poster/doodle-dopamine__f.jpg",
+     "length": 40.0
+    }
+   ]
+  },
+  {
+   "id": "game-dopamine",
+   "title": "Cheap dopamine, the game",
+   "type": "Retro game style ad",
+   "kind": "motion",
+   "hook": "",
+   "about": "The same script played as a mid 2000s open world console game, with a low poly player in a foggy suburb.",
+   "date": "2026-12-03",
+   "switch": "Voice",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "m",
+     "label": "Male voice",
+     "watch": "/portfolio-media/watch/game-dopamine__m.mp4",
+     "prev": "/portfolio-media/prev/game-dopamine__m.mp4",
+     "poster": "/portfolio-media/poster/game-dopamine__m.jpg",
+     "length": 37.6
+    },
+    {
+     "key": "f",
+     "label": "Female voice",
+     "watch": "/portfolio-media/watch/game-dopamine__f.mp4",
+     "prev": "/portfolio-media/prev/game-dopamine__f.mp4",
+     "poster": "/portfolio-media/poster/game-dopamine__f.jpg",
+     "length": 40.0
+    }
+   ]
+  },
+  {
+   "id": "stickman-dopamine",
+   "title": "Cheap dopamine, the stickman",
+   "type": "Stickman explainer",
+   "kind": "motion",
+   "hook": "",
+   "about": "The same script again as flat stickman scenes, one small action per line.",
+   "date": "2026-12-03",
+   "switch": "Voice",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "m",
+     "label": "Male voice",
+     "watch": "/portfolio-media/watch/stickman-dopamine__m.mp4",
+     "prev": "/portfolio-media/prev/stickman-dopamine__m.mp4",
+     "poster": "/portfolio-media/poster/stickman-dopamine__m.jpg",
+     "length": 37.6
+    },
+    {
+     "key": "f",
+     "label": "Female voice",
+     "watch": "/portfolio-media/watch/stickman-dopamine__f.mp4",
+     "prev": "/portfolio-media/prev/stickman-dopamine__f.mp4",
+     "poster": "/portfolio-media/poster/stickman-dopamine__f.jpg",
+     "length": 40.0
+    }
+   ]
+  },
+  {
+   "id": "netflix-email",
+   "title": "Three hours of Netflix, one email",
+   "type": "Two creator UGC",
+   "kind": "ugc",
+   "hook": "",
+   "about": "Two AI creators trade lines at a very fast pace, cut like a paid creator ad.",
+   "date": "2026-12-03",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/netflix-email__main.mp4",
+     "prev": "/portfolio-media/prev/netflix-email__main.mp4",
+     "poster": "/portfolio-media/poster/netflix-email__main.jpg",
+     "length": 55.9
+    }
+   ]
+  },
+  {
+   "id": "cortisol-signs",
+   "title": "Signs of high cortisol",
+   "type": "UGC demo ad",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A presenter uses props to walk through the signs, one by one.",
+   "date": "2026-12-03",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/cortisol-signs__main.mp4",
+     "prev": "/portfolio-media/prev/cortisol-signs__main.mp4",
+     "poster": "/portfolio-media/poster/cortisol-signs__main.jpg",
+     "length": 57.0
+    }
+   ]
+  },
+  {
+   "id": "cortisol-yap",
+   "title": "Men and high cortisol",
+   "type": "Selfie yap ad",
+   "kind": "ugc",
+   "hook": "High cortisol isn't something men over 40 talk about enough.",
+   "about": "A selfie yap explainer: the speaker becomes a tilted cutout talking in the corner over full screen cortisol charts and b roll, with title box captions.",
+   "date": "2026-12-02",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "media/watch/cortisol-yap__main.mp4",
+     "prev": "media/prev/cortisol-yap__main.mp4",
+     "poster": "media/poster/cortisol-yap__main.jpg",
+     "length": 68.6
+    }
+   ]
+  },
+  {
+   "id": "cortisol-whiteboard",
+   "title": "The cortisol whiteboard",
+   "type": "Split screen explainer",
+   "kind": "vsl",
+   "hook": "",
+   "about": "A presenter talks on top while a whiteboard fills up below, photos dragged in by a cursor with red arrows and typed labels.",
+   "date": "2026-12-02",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/cortisol-whiteboard__main.mp4",
+     "prev": "/portfolio-media/prev/cortisol-whiteboard__main.mp4",
+     "poster": "/portfolio-media/poster/cortisol-whiteboard__main.jpg",
+     "length": 106.2
+    }
+   ]
+  },
+  {
+   "id": "gift-exchange",
+   "title": "Exchange gift challenge",
+   "type": "AI skit ad",
+   "kind": "ugc",
+   "hook": "Okay, exchange gift challenge. Christmas edition.",
+   "about": "A couple play the exchange gift challenge behind their kitchen island, round by round, with flat 2D motion graphics on every beat, and the final round is a focus supplement for her and a sleep supplement for him.",
+   "date": "2026-12-01",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "media/watch/gift-exchange__main.mp4",
+     "prev": "media/prev/gift-exchange__main.mp4",
+     "poster": "media/poster/gift-exchange__main.jpg",
+     "length": 33.5
+    }
+   ]
+  },
+  {
+   "id": "dad-everything",
+   "title": "Dad has everything",
+   "type": "AI skit ad",
+   "kind": "ugc",
+   "hook": "My dad says he has everything. He doesn't have a good night's sleep.",
+   "about": "A son talks to camera in his parked car, then visits his dad, whose polo tee from last year is still in the plastic. Handheld family reel look copied from a real TikTok, with a lo-fi bed and 2D graphics.",
+   "date": "2026-12-01",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "media/watch/dad-everything__h1.mp4",
+     "prev": "media/prev/dad-everything__h1.mp4",
+     "poster": "media/poster/dad-everything__h1.jpg",
+     "length": 33.9
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "media/watch/dad-everything__h2.mp4",
+     "prev": "media/prev/dad-everything__h2.mp4",
+     "poster": "media/poster/dad-everything__h2.jpg",
+     "length": 34.7
+    }
+   ]
+  },
+  {
+   "id": "fourteen-gifts",
+   "title": "Fourteen gifts, none for me",
+   "type": "AI UGC talking head",
+   "kind": "ugc",
+   "hook": "I bought gifts for fourteen people this year.",
+   "about": "A woman wraps gifts on her living room floor at night with a long handwritten list, then adds one gift for herself. One body tested with three hooks.",
+   "date": "2026-12-01",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "501",
+     "label": "Hook 1",
+     "watch": "media/watch/fourteen-gifts__501.mp4",
+     "prev": "media/prev/fourteen-gifts__501.mp4",
+     "poster": "media/poster/fourteen-gifts__501.jpg",
+     "length": 31.1
+    },
+    {
+     "key": "511",
+     "label": "Hook 2",
+     "watch": "media/watch/fourteen-gifts__511.mp4",
+     "prev": "media/prev/fourteen-gifts__511.mp4",
+     "poster": "media/poster/fourteen-gifts__511.jpg",
+     "length": 31.5
+    },
+    {
+     "key": "512",
+     "label": "Hook 3",
+     "watch": "media/watch/fourteen-gifts__512.mp4",
+     "prev": "media/prev/fourteen-gifts__512.mp4",
+     "poster": "media/poster/fourteen-gifts__512.jpg",
+     "length": 27.1
+    }
+   ]
+  },
+  {
+   "id": "boss-gift",
+   "title": "What did you get your boss?",
+   "type": "Street interview ad",
+   "kind": "ugc",
+   "hook": "What did you get your boss for Christmas?",
+   "about": "An AI street interview: an office worker runs through the bad gifts his team gave their boss, and the product is only named when the interviewer asks at the very end.",
+   "date": "2026-12-01",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "media/watch/boss-gift__main.mp4",
+     "prev": "media/prev/boss-gift__main.mp4",
+     "poster": "media/poster/boss-gift__main.jpg",
+     "length": 47.6
+    }
+   ]
+  },
+  {
+   "id": "cortisol-song",
+   "title": "The high cortisol song",
+   "type": "3D animated song ad",
+   "kind": "song",
+   "hook": "This is what high cortisol feels like. After forty.",
+   "about": "A song ad with a 3D cartoon skeleton whose bones glow red with stress and turn warm gold once the supplement comes in, one sung line per quick cut.",
+   "date": "2026-12-01",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "media/watch/cortisol-song__main.mp4",
+     "prev": "media/prev/cortisol-song__main.mp4",
+     "poster": "media/poster/cortisol-song__main.jpg",
+     "length": 62.6
+    }
+   ]
+  },
+  {
+   "id": "practitioner-podcast",
+   "title": "The practitioner podcast",
+   "type": "Podcast split screen",
+   "kind": "vsl",
+   "hook": "",
+   "about": "A split screen podcast ad with a Chinese medicine practitioner and seasonal b roll, revised to the client's notes. Five hooks were made, three shown here.",
+   "date": "2026-11-30",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "/portfolio-media/watch/practitioner-podcast__h1.mp4",
+     "prev": "/portfolio-media/prev/practitioner-podcast__h1.mp4",
+     "poster": "/portfolio-media/poster/practitioner-podcast__h1.jpg",
+     "length": 152.6
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "/portfolio-media/watch/practitioner-podcast__h2.mp4",
+     "prev": "/portfolio-media/prev/practitioner-podcast__h2.mp4",
+     "poster": "/portfolio-media/poster/practitioner-podcast__h2.jpg",
+     "length": 153.4
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "/portfolio-media/watch/practitioner-podcast__h3.mp4",
+     "prev": "/portfolio-media/prev/practitioner-podcast__h3.mp4",
+     "poster": "/portfolio-media/poster/practitioner-podcast__h3.jpg",
+     "length": 152.4
+    }
+   ]
+  },
+  {
+   "id": "planner",
+   "title": "The planner I used for six days",
+   "type": "Unboxing VO ad",
+   "kind": "ugc",
+   "hook": "I bought myself a planner last January. I used it for six days.",
+   "about": "A voiced unboxing: last year's abandoned planner, a gift she wrapped for herself, and a focused morning at her desk. One body tested with three hooks.",
+   "date": "2026-11-26",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "media/watch/planner__h1.mp4",
+     "prev": "media/prev/planner__h1.mp4",
+     "poster": "media/poster/planner__h1.jpg",
+     "length": 41.4
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "media/watch/planner__h2.mp4",
+     "prev": "media/prev/planner__h2.mp4",
+     "poster": "media/poster/planner__h2.jpg",
+     "length": 41.2
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "media/watch/planner__h3.mp4",
+     "prev": "media/prev/planner__h3.mp4",
+     "poster": "media/poster/planner__h3.jpg",
+     "length": 38.0
+    }
+   ]
+  },
+  {
+   "id": "twelfth-mug",
+   "title": "She does not need a 12th mug",
+   "type": "AI skit ad",
+   "kind": "ugc",
+   "hook": "Your colleague does not need a twelfth mug.",
+   "about": "An office pantry skit: one colleague talks another out of a novelty mug for their tired teammate, with silent cutaways to her eleven mugs. One body tested with three hooks.",
+   "date": "2026-11-26",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "media/watch/twelfth-mug__h1.mp4",
+     "prev": "media/prev/twelfth-mug__h1.mp4",
+     "poster": "media/poster/twelfth-mug__h1.jpg",
+     "length": 45.5
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "media/watch/twelfth-mug__h2.mp4",
+     "prev": "media/prev/twelfth-mug__h2.mp4",
+     "poster": "media/poster/twelfth-mug__h2.jpg",
+     "length": 45.5
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "media/watch/twelfth-mug__h3.mp4",
+     "prev": "media/prev/twelfth-mug__h3.mp4",
+     "poster": "media/poster/twelfth-mug__h3.jpg",
+     "length": 46.5
+    }
+   ]
+  },
+  {
+   "id": "founder-wine",
+   "title": "Every founder gets wine",
+   "type": "AI UGC talking head",
+   "kind": "ugc",
+   "hook": "Every founder gets wine for Christmas, right? Nobody gives us a clear head.",
+   "about": "A cafe owner slouched at a corner table after closing rants about December, next to a counter of client hampers and wine. One body tested with three hooks.",
+   "date": "2026-11-26",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "media/watch/founder-wine__h1.mp4",
+     "prev": "media/prev/founder-wine__h1.mp4",
+     "poster": "media/poster/founder-wine__h1.jpg",
+     "length": 42.9
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "media/watch/founder-wine__h2.mp4",
+     "prev": "media/prev/founder-wine__h2.mp4",
+     "poster": "media/poster/founder-wine__h2.jpg",
+     "length": 42.4
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "media/watch/founder-wine__h3.mp4",
+     "prev": "media/prev/founder-wine__h3.mp4",
+     "poster": "media/poster/founder-wine__h3.jpg",
+     "length": 37.7
+    }
+   ]
+  },
+  {
+   "id": "mum-mug",
+   "title": "What Mum gets vs what Mum needs",
+   "type": "Split screen ad",
+   "kind": "ugc",
+   "hook": "Another World's Best Mum mug. Mum would rather think straight.",
+   "about": "A split screen of the same desk: on top, a foggy mum with another World's Best Mum mug; below, the same mum focused and ticking off her list. Then the bottom half takes over. Three hooks.",
+   "date": "2026-11-26",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "media/watch/mum-mug__h1.mp4",
+     "prev": "media/prev/mum-mug__h1.mp4",
+     "poster": "media/poster/mum-mug__h1.jpg",
+     "length": 45.2
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "media/watch/mum-mug__h2.mp4",
+     "prev": "media/prev/mum-mug__h2.mp4",
+     "poster": "media/poster/mum-mug__h2.jpg",
+     "length": 44.8
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "media/watch/mum-mug__h3.mp4",
+     "prev": "media/prev/mum-mug__h3.mp4",
+     "poster": "media/poster/mum-mug__h3.jpg",
+     "length": 45.1
+    }
+   ]
+  },
+  {
+   "id": "secret-santa",
+   "title": "Secret Santa get ready with me",
+   "type": "AI UGC talking head",
+   "kind": "ugc",
+   "hook": "Do you want to hear what I got myself for Secret Santa?",
+   "about": "A get ready with me by a mum in her 40s at her dressing table: every Secret Santa gets her a candle or a bath set, so this year she is her own Secret Santa. Three hooks.",
+   "date": "2026-11-25",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "media/watch/secret-santa__h1.mp4",
+     "prev": "media/prev/secret-santa__h1.mp4",
+     "poster": "media/poster/secret-santa__h1.jpg",
+     "length": 48.2
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "media/watch/secret-santa__h2.mp4",
+     "prev": "media/prev/secret-santa__h2.mp4",
+     "poster": "media/poster/secret-santa__h2.jpg",
+     "length": 49.0
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "media/watch/secret-santa__h3.mp4",
+     "prev": "media/prev/secret-santa__h3.mp4",
+     "poster": "media/poster/secret-santa__h3.jpg",
+     "length": 45.5
+    }
+   ]
+  },
+  {
+   "id": "separate-rooms",
+   "title": "We sleep in separate rooms now",
+   "type": "AI skit ad",
+   "kind": "ugc",
+   "hook": "We sleep in separate rooms now. Not because we fought.",
+   "about": "A wife films a top-down selfie rant from the study's sofa bed because her husband tosses and turns, swaps her pillow gift for a sleep supplement, and a week later she is back in her own bed. Three hooks.",
+   "date": "2026-11-25",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "media/watch/separate-rooms__h1.mp4",
+     "prev": "media/prev/separate-rooms__h1.mp4",
+     "poster": "media/poster/separate-rooms__h1.jpg",
+     "length": 34.8
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "media/watch/separate-rooms__h2.mp4",
+     "prev": "media/prev/separate-rooms__h2.mp4",
+     "poster": "media/poster/separate-rooms__h2.jpg",
+     "length": 34.5
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "media/watch/separate-rooms__h3.mp4",
+     "prev": "media/prev/separate-rooms__h3.mp4",
+     "poster": "media/poster/separate-rooms__h3.jpg",
+     "length": 29.7
+    }
+   ]
+  },
+  {
+   "id": "candle-podcast",
+   "title": "He got her a candle. Again.",
+   "type": "Podcast skit",
+   "kind": "ugc",
+   "hook": "",
+   "about": "Three friends on a podcast set roast one of them over his Christmas gift. Three hooks.",
+   "date": "2026-11-25",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "/portfolio-media/watch/candle-podcast__h1.mp4",
+     "prev": "/portfolio-media/prev/candle-podcast__h1.mp4",
+     "poster": "/portfolio-media/poster/candle-podcast__h1.jpg",
+     "length": 62.5
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "/portfolio-media/watch/candle-podcast__h2.mp4",
+     "prev": "/portfolio-media/prev/candle-podcast__h2.mp4",
+     "poster": "/portfolio-media/poster/candle-podcast__h2.jpg",
+     "length": 59.0
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "/portfolio-media/watch/candle-podcast__h3.mp4",
+     "prev": "/portfolio-media/prev/candle-podcast__h3.mp4",
+     "poster": "/portfolio-media/poster/candle-podcast__h3.jpg",
+     "length": 60.2
+    }
+   ]
+  },
+  {
+   "id": "gift-tiers",
+   "title": "Christmas gifts, ranked",
+   "type": "Tier list ad",
+   "kind": "ugc",
+   "hook": "",
+   "about": "Gifts ranked by how many nights they really get used. Three hooks.",
+   "date": "2026-11-25",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "/portfolio-media/watch/gift-tiers__h1.mp4",
+     "prev": "/portfolio-media/prev/gift-tiers__h1.mp4",
+     "poster": "/portfolio-media/poster/gift-tiers__h1.jpg",
+     "length": 41.8
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "/portfolio-media/watch/gift-tiers__h2.mp4",
+     "prev": "/portfolio-media/prev/gift-tiers__h2.mp4",
+     "poster": "/portfolio-media/poster/gift-tiers__h2.jpg",
+     "length": 41.9
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "/portfolio-media/watch/gift-tiers__h3.mp4",
+     "prev": "/portfolio-media/prev/gift-tiers__h3.mp4",
+     "poster": "/portfolio-media/poster/gift-tiers__h3.jpg",
+     "length": 41.0
+    }
+   ]
+  },
+  {
+   "id": "griddle",
+   "title": "Toothpaste on a burnt griddle",
+   "type": "Cleaning hack reel",
+   "kind": "recipe",
+   "hook": "Toothpaste on a burnt griddle. Sounds crazy? Watch.",
+   "about": "A backyard cleaning hack that goes from burnt black to breakfast in 17 seconds.",
+   "date": "2026-11-23",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/griddle__main.mp4",
+     "prev": "/portfolio-media/prev/griddle__main.mp4",
+     "poster": "/portfolio-media/poster/griddle__main.jpg",
+     "length": 17.4
     }
    ]
   },
@@ -41,6 +1363,240 @@
      "prev": "media/prev/liver-clay__main.mp4",
      "poster": "media/poster/liver-clay__main.jpg",
      "length": 45.0
+    }
+   ]
+  },
+  {
+   "id": "energy-line",
+   "title": "Why 3PM hits so hard",
+   "type": "Motion graphics explainer",
+   "kind": "motion",
+   "hook": "",
+   "about": "One chart carries the whole ad: energy across a working day, with a ticking clock and a battery that drains. Three hooks.",
+   "date": "2026-11-20",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "/portfolio-media/watch/energy-line__h1.mp4",
+     "prev": "/portfolio-media/prev/energy-line__h1.mp4",
+     "poster": "/portfolio-media/poster/energy-line__h1.jpg",
+     "length": 36.8
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "/portfolio-media/watch/energy-line__h2.mp4",
+     "prev": "/portfolio-media/prev/energy-line__h2.mp4",
+     "poster": "/portfolio-media/poster/energy-line__h2.jpg",
+     "length": 37.7
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "/portfolio-media/watch/energy-line__h3.mp4",
+     "prev": "/portfolio-media/prev/energy-line__h3.mp4",
+     "poster": "/portfolio-media/poster/energy-line__h3.jpg",
+     "length": 36.9
+    }
+   ]
+  },
+  {
+   "id": "more-hours",
+   "title": "You don't need more hours",
+   "type": "Faceless b roll ad",
+   "kind": "ugc",
+   "hook": "",
+   "about": "A first person voice over on faceless b roll, with time stamps that carry the day. Three hooks.",
+   "date": "2026-11-20",
+   "switch": "Hook",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "h1",
+     "label": "Hook 1",
+     "watch": "/portfolio-media/watch/more-hours__h1.mp4",
+     "prev": "/portfolio-media/prev/more-hours__h1.mp4",
+     "poster": "/portfolio-media/poster/more-hours__h1.jpg",
+     "length": 35.2
+    },
+    {
+     "key": "h2",
+     "label": "Hook 2",
+     "watch": "/portfolio-media/watch/more-hours__h2.mp4",
+     "prev": "/portfolio-media/prev/more-hours__h2.mp4",
+     "poster": "/portfolio-media/poster/more-hours__h2.jpg",
+     "length": 37.7
+    },
+    {
+     "key": "h3",
+     "label": "Hook 3",
+     "watch": "/portfolio-media/watch/more-hours__h3.mp4",
+     "prev": "/portfolio-media/prev/more-hours__h3.mp4",
+     "poster": "/portfolio-media/poster/more-hours__h3.jpg",
+     "length": 37.9
+    }
+   ]
+  },
+  {
+   "id": "coffee-song",
+   "title": "The coffee addict song",
+   "type": "Cartoon song ad",
+   "kind": "song",
+   "hook": "The coffee addict song",
+   "about": "A cartoon capybara sings through a coffee addict's day, card by card, until the plot twist.",
+   "date": "2026-11-19",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/coffee-song__main.mp4",
+     "prev": "/portfolio-media/prev/coffee-song__main.mp4",
+     "poster": "/portfolio-media/poster/coffee-song__main.jpg",
+     "length": 81.8
+    }
+   ]
+  },
+  {
+   "id": "capybara-racer",
+   "title": "The capybara racer",
+   "type": "2D doodle explainer",
+   "kind": "motion",
+   "hook": "",
+   "about": "A capybara in a racing suit explains a start light panel, one lamp per ingredient.",
+   "date": "2026-11-19",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/capybara-racer__main.mp4",
+     "prev": "/portfolio-media/prev/capybara-racer__main.mp4",
+     "poster": "/portfolio-media/poster/capybara-racer__main.jpg",
+     "length": 50.1
+    }
+   ]
+  },
+  {
+   "id": "vinegar-neck",
+   "title": "Vinegar on the back of your neck",
+   "type": "Home remedy reel",
+   "kind": "recipe",
+   "hook": "",
+   "about": "A two person demo reel with a fizzing pour as the hook, made with three presenters.",
+   "date": "2026-11-19",
+   "switch": "Presenter",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "a_cap_man",
+     "label": "Cap",
+     "watch": "/portfolio-media/watch/vinegar-neck__a_cap_man.mp4",
+     "prev": "/portfolio-media/prev/vinegar-neck__a_cap_man.mp4",
+     "poster": "/portfolio-media/poster/vinegar-neck__a_cap_man.jpg",
+     "length": 35.7
+    },
+    {
+     "key": "black_durag_man",
+     "label": "Black durag",
+     "watch": "/portfolio-media/watch/vinegar-neck__black_durag_man.mp4",
+     "prev": "/portfolio-media/prev/vinegar-neck__black_durag_man.mp4",
+     "poster": "/portfolio-media/poster/vinegar-neck__black_durag_man.jpg",
+     "length": 34.1
+    },
+    {
+     "key": "red_durag_man",
+     "label": "Red durag",
+     "watch": "/portfolio-media/watch/vinegar-neck__red_durag_man.mp4",
+     "prev": "/portfolio-media/prev/vinegar-neck__red_durag_man.mp4",
+     "poster": "/portfolio-media/poster/vinegar-neck__red_durag_man.jpg",
+     "length": 35.3
+    }
+   ]
+  },
+  {
+   "id": "ranch",
+   "title": "Ranch on a hot pan",
+   "type": "Healthy swap reel",
+   "kind": "recipe",
+   "hook": "Drop ranch on a hot pan and watch what comes out.",
+   "about": "The oil bubbles out of the bottled version, then the real one gets made in a blender. Three presenters.",
+   "date": "2026-11-19",
+   "switch": "Presenter",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "a_cap_man",
+     "label": "Cap",
+     "watch": "/portfolio-media/watch/ranch__a_cap_man.mp4",
+     "prev": "/portfolio-media/prev/ranch__a_cap_man.mp4",
+     "poster": "/portfolio-media/poster/ranch__a_cap_man.jpg",
+     "length": 37.5
+    },
+    {
+     "key": "black_durag_man",
+     "label": "Black durag",
+     "watch": "/portfolio-media/watch/ranch__black_durag_man.mp4",
+     "prev": "/portfolio-media/prev/ranch__black_durag_man.mp4",
+     "poster": "/portfolio-media/poster/ranch__black_durag_man.jpg",
+     "length": 36.6
+    },
+    {
+     "key": "red_durag_man",
+     "label": "Red durag",
+     "watch": "/portfolio-media/watch/ranch__red_durag_man.mp4",
+     "prev": "/portfolio-media/prev/ranch__red_durag_man.mp4",
+     "poster": "/portfolio-media/poster/ranch__red_durag_man.jpg",
+     "length": 36.2
+    }
+   ]
+  },
+  {
+   "id": "vapor-rub",
+   "title": "The vapor rub trick",
+   "type": "Home remedy reel",
+   "kind": "recipe",
+   "hook": "",
+   "about": "A demo reel with an orbit shot and a clear mannequin explainer. Three presenters.",
+   "date": "2026-11-18",
+   "switch": "Presenter",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "a_cap_man",
+     "label": "Cap",
+     "watch": "/portfolio-media/watch/vapor-rub__a_cap_man.mp4",
+     "prev": "/portfolio-media/prev/vapor-rub__a_cap_man.mp4",
+     "poster": "/portfolio-media/poster/vapor-rub__a_cap_man.jpg",
+     "length": 31.5
+    },
+    {
+     "key": "black_durag_man",
+     "label": "Black durag",
+     "watch": "/portfolio-media/watch/vapor-rub__black_durag_man.mp4",
+     "prev": "/portfolio-media/prev/vapor-rub__black_durag_man.mp4",
+     "poster": "/portfolio-media/poster/vapor-rub__black_durag_man.jpg",
+     "length": 31.7
+    },
+    {
+     "key": "red_durag_man",
+     "label": "Red durag",
+     "watch": "/portfolio-media/watch/vapor-rub__red_durag_man.mp4",
+     "prev": "/portfolio-media/prev/vapor-rub__red_durag_man.mp4",
+     "poster": "/portfolio-media/poster/vapor-rub__red_durag_man.jpg",
+     "length": 31.4
     }
    ]
   },
@@ -71,6 +1627,44 @@
      "prev": "media/prev/memory-book__h3.mp4",
      "poster": "media/poster/memory-book__h3.jpg",
      "length": 69.3
+    }
+   ]
+  },
+  {
+   "id": "oat-bread",
+   "title": "No flour oat bread",
+   "type": "Recipe reel",
+   "kind": "recipe",
+   "hook": "",
+   "about": "Oats already pouring on frame one, then locked overhead shots of every seed and flake. Three presenters.",
+   "date": "2026-11-17",
+   "switch": "Presenter",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "a_cap_man",
+     "label": "Cap",
+     "watch": "/portfolio-media/watch/oat-bread__a_cap_man.mp4",
+     "prev": "/portfolio-media/prev/oat-bread__a_cap_man.mp4",
+     "poster": "/portfolio-media/poster/oat-bread__a_cap_man.jpg",
+     "length": 48.4
+    },
+    {
+     "key": "black_durag_man",
+     "label": "Black durag",
+     "watch": "/portfolio-media/watch/oat-bread__black_durag_man.mp4",
+     "prev": "/portfolio-media/prev/oat-bread__black_durag_man.mp4",
+     "poster": "/portfolio-media/poster/oat-bread__black_durag_man.jpg",
+     "length": 47.6
+    },
+    {
+     "key": "red_durag_man",
+     "label": "Red durag",
+     "watch": "/portfolio-media/watch/oat-bread__red_durag_man.mp4",
+     "prev": "/portfolio-media/prev/oat-bread__red_durag_man.mp4",
+     "poster": "/portfolio-media/poster/oat-bread__red_durag_man.jpg",
+     "length": 47.0
     }
    ]
   },
@@ -197,6 +1791,82 @@
      "prev": "media/prev/eye-smoothie__main.mp4",
      "poster": "media/poster/eye-smoothie__main.jpg",
      "length": 62.8
+    }
+   ]
+  },
+  {
+   "id": "banana-chips",
+   "title": "Smashed banana chips",
+   "type": "Recipe reel",
+   "kind": "recipe",
+   "hook": "",
+   "about": "A super low macro hook: a steel press smashing a banana slice flat. Three presenters.",
+   "date": "2026-11-16",
+   "switch": "Presenter",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "a_cap_man",
+     "label": "Cap",
+     "watch": "/portfolio-media/watch/banana-chips__a_cap_man.mp4",
+     "prev": "/portfolio-media/prev/banana-chips__a_cap_man.mp4",
+     "poster": "/portfolio-media/poster/banana-chips__a_cap_man.jpg",
+     "length": 32.3
+    },
+    {
+     "key": "black_durag_man",
+     "label": "Black durag",
+     "watch": "/portfolio-media/watch/banana-chips__black_durag_man.mp4",
+     "prev": "/portfolio-media/prev/banana-chips__black_durag_man.mp4",
+     "poster": "/portfolio-media/poster/banana-chips__black_durag_man.jpg",
+     "length": 33.4
+    },
+    {
+     "key": "red_durag_man",
+     "label": "Red durag",
+     "watch": "/portfolio-media/watch/banana-chips__red_durag_man.mp4",
+     "prev": "/portfolio-media/prev/banana-chips__red_durag_man.mp4",
+     "poster": "/portfolio-media/poster/banana-chips__red_durag_man.jpg",
+     "length": 35.1
+    }
+   ]
+  },
+  {
+   "id": "pot-pie-soup",
+   "title": "Chicken pot pie soup",
+   "type": "Recipe reel",
+   "kind": "recipe",
+   "hook": "",
+   "about": "A block of cream cheese dropped into hot broth, then a helicopter shot of the lid going on. Three presenters.",
+   "date": "2026-11-16",
+   "switch": "Presenter",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "a_cap_man",
+     "label": "Cap",
+     "watch": "/portfolio-media/watch/pot-pie-soup__a_cap_man.mp4",
+     "prev": "/portfolio-media/prev/pot-pie-soup__a_cap_man.mp4",
+     "poster": "/portfolio-media/poster/pot-pie-soup__a_cap_man.jpg",
+     "length": 42.7
+    },
+    {
+     "key": "black_durag_man",
+     "label": "Black durag",
+     "watch": "/portfolio-media/watch/pot-pie-soup__black_durag_man.mp4",
+     "prev": "/portfolio-media/prev/pot-pie-soup__black_durag_man.mp4",
+     "poster": "/portfolio-media/poster/pot-pie-soup__black_durag_man.jpg",
+     "length": 40.6
+    },
+    {
+     "key": "red_durag_man",
+     "label": "Red durag",
+     "watch": "/portfolio-media/watch/pot-pie-soup__red_durag_man.mp4",
+     "prev": "/portfolio-media/prev/pot-pie-soup__red_durag_man.mp4",
+     "poster": "/portfolio-media/poster/pot-pie-soup__red_durag_man.jpg",
+     "length": 42.3
     }
    ]
   },
@@ -369,6 +2039,130 @@
    ]
   },
   {
+   "id": "hazelnut",
+   "title": "Hazelnut chocolate spread",
+   "type": "Recipe reel",
+   "kind": "recipe",
+   "hook": "",
+   "about": "The jar everyone knows goes on a hot pan first, then the homemade one gets blended. Six presenters, one script.",
+   "date": "2026-11-13",
+   "switch": "Presenter",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "penei",
+     "label": "Penei",
+     "watch": "/portfolio-media/watch/hazelnut__penei.mp4",
+     "prev": "/portfolio-media/prev/hazelnut__penei.mp4",
+     "poster": "/portfolio-media/poster/hazelnut__penei.jpg",
+     "length": 47.3
+    },
+    {
+     "key": "eddie",
+     "label": "Eddie",
+     "watch": "/portfolio-media/watch/hazelnut__eddie.mp4",
+     "prev": "/portfolio-media/prev/hazelnut__eddie.mp4",
+     "poster": "/portfolio-media/poster/hazelnut__eddie.jpg",
+     "length": 49.3
+    },
+    {
+     "key": "eric",
+     "label": "Eric",
+     "watch": "/portfolio-media/watch/hazelnut__eric.mp4",
+     "prev": "/portfolio-media/prev/hazelnut__eric.mp4",
+     "poster": "/portfolio-media/poster/hazelnut__eric.jpg",
+     "length": 50.2
+    },
+    {
+     "key": "kellan",
+     "label": "Kellan",
+     "watch": "/portfolio-media/watch/hazelnut__kellan.mp4",
+     "prev": "/portfolio-media/prev/hazelnut__kellan.mp4",
+     "poster": "/portfolio-media/poster/hazelnut__kellan.jpg",
+     "length": 47.9
+    },
+    {
+     "key": "pete",
+     "label": "Pete",
+     "watch": "/portfolio-media/watch/hazelnut__pete.mp4",
+     "prev": "/portfolio-media/prev/hazelnut__pete.mp4",
+     "poster": "/portfolio-media/poster/hazelnut__pete.jpg",
+     "length": 49.3
+    },
+    {
+     "key": "pierre",
+     "label": "Pierre",
+     "watch": "/portfolio-media/watch/hazelnut__pierre.mp4",
+     "prev": "/portfolio-media/prev/hazelnut__pierre.mp4",
+     "poster": "/portfolio-media/poster/hazelnut__pierre.jpg",
+     "length": 50.2
+    }
+   ]
+  },
+  {
+   "id": "apple-crisp",
+   "title": "Cinnamon apple crisp",
+   "type": "Recipe reel",
+   "kind": "recipe",
+   "hook": "",
+   "about": "Apples sliced with the skin on, and a spoon cracking the crunchy top. Six presenters, one script.",
+   "date": "2026-11-12",
+   "switch": "Presenter",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "penei",
+     "label": "Penei",
+     "watch": "/portfolio-media/watch/apple-crisp__penei.mp4",
+     "prev": "/portfolio-media/prev/apple-crisp__penei.mp4",
+     "poster": "/portfolio-media/poster/apple-crisp__penei.jpg",
+     "length": 56.1
+    },
+    {
+     "key": "eddie",
+     "label": "Eddie",
+     "watch": "/portfolio-media/watch/apple-crisp__eddie.mp4",
+     "prev": "/portfolio-media/prev/apple-crisp__eddie.mp4",
+     "poster": "/portfolio-media/poster/apple-crisp__eddie.jpg",
+     "length": 54.7
+    },
+    {
+     "key": "eric",
+     "label": "Eric",
+     "watch": "/portfolio-media/watch/apple-crisp__eric.mp4",
+     "prev": "/portfolio-media/prev/apple-crisp__eric.mp4",
+     "poster": "/portfolio-media/poster/apple-crisp__eric.jpg",
+     "length": 55.8
+    },
+    {
+     "key": "kellan",
+     "label": "Kellan",
+     "watch": "/portfolio-media/watch/apple-crisp__kellan.mp4",
+     "prev": "/portfolio-media/prev/apple-crisp__kellan.mp4",
+     "poster": "/portfolio-media/poster/apple-crisp__kellan.jpg",
+     "length": 54.1
+    },
+    {
+     "key": "pete",
+     "label": "Pete",
+     "watch": "/portfolio-media/watch/apple-crisp__pete.mp4",
+     "prev": "/portfolio-media/prev/apple-crisp__pete.mp4",
+     "poster": "/portfolio-media/poster/apple-crisp__pete.jpg",
+     "length": 59.0
+    },
+    {
+     "key": "pierre",
+     "label": "Pierre",
+     "watch": "/portfolio-media/watch/apple-crisp__pierre.mp4",
+     "prev": "/portfolio-media/prev/apple-crisp__pierre.mp4",
+     "poster": "/portfolio-media/poster/apple-crisp__pierre.jpg",
+     "length": 55.6
+    }
+   ]
+  },
+  {
    "id": "popovers",
    "title": "Garlic Parmesan popovers",
    "type": "Recipe reel",
@@ -387,6 +2181,68 @@
      "prev": "media/prev/popovers__main.mp4",
      "poster": "media/poster/popovers__main.jpg",
      "length": 46.4
+    }
+   ]
+  },
+  {
+   "id": "green-bean-fries",
+   "title": "Green bean Parmesan fries",
+   "type": "Recipe reel",
+   "kind": "recipe",
+   "hook": "",
+   "about": "Green beans shaken in a jar and filmed from inside the oven. Six presenters, one script.",
+   "date": "2026-11-09",
+   "switch": "Presenter",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "penei",
+     "label": "Penei",
+     "watch": "/portfolio-media/watch/green-bean-fries__penei.mp4",
+     "prev": "/portfolio-media/prev/green-bean-fries__penei.mp4",
+     "poster": "/portfolio-media/poster/green-bean-fries__penei.jpg",
+     "length": 40.1
+    },
+    {
+     "key": "eddie",
+     "label": "Eddie",
+     "watch": "/portfolio-media/watch/green-bean-fries__eddie.mp4",
+     "prev": "/portfolio-media/prev/green-bean-fries__eddie.mp4",
+     "poster": "/portfolio-media/poster/green-bean-fries__eddie.jpg",
+     "length": 38.9
+    },
+    {
+     "key": "eric",
+     "label": "Eric",
+     "watch": "/portfolio-media/watch/green-bean-fries__eric.mp4",
+     "prev": "/portfolio-media/prev/green-bean-fries__eric.mp4",
+     "poster": "/portfolio-media/poster/green-bean-fries__eric.jpg",
+     "length": 41.6
+    },
+    {
+     "key": "kellan",
+     "label": "Kellan",
+     "watch": "/portfolio-media/watch/green-bean-fries__kellan.mp4",
+     "prev": "/portfolio-media/prev/green-bean-fries__kellan.mp4",
+     "poster": "/portfolio-media/poster/green-bean-fries__kellan.jpg",
+     "length": 38.7
+    },
+    {
+     "key": "pete",
+     "label": "Pete",
+     "watch": "/portfolio-media/watch/green-bean-fries__pete.mp4",
+     "prev": "/portfolio-media/prev/green-bean-fries__pete.mp4",
+     "poster": "/portfolio-media/poster/green-bean-fries__pete.jpg",
+     "length": 39.1
+    },
+    {
+     "key": "pierre",
+     "label": "Pierre",
+     "watch": "/portfolio-media/watch/green-bean-fries__pierre.mp4",
+     "prev": "/portfolio-media/prev/green-bean-fries__pierre.mp4",
+     "poster": "/portfolio-media/poster/green-bean-fries__pierre.jpg",
+     "length": 41.4
     }
    ]
   },
@@ -482,7 +2338,7 @@
    "id": "drama",
    "title": "AI drama short",
    "type": "AI short film",
-   "kind": "film",
+   "kind": "drama",
    "hook": "",
    "about": "A live action look AI drama cut for Shorts, with a strong first three seconds hook.",
    "date": "2026-07-15",

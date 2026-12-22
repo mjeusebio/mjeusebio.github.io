@@ -1,659 +1,176 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mharve Justine Eusebio · AI video ads</title>
-<meta name="description" content="UGC avatar ads, recipe reels, Pixar style story ads and AI short films, each built around a hook for the first three seconds. Made by Mharve Justine Eusebio in Manila, working remote.">
+<meta name="description" content="AI drama ads, UGC avatar ads, Pixar style 3D, song ads and recipe reels, each built around a hook for the first three seconds. Made by Mharve Justine Eusebio in Manila, working remote.">
 <meta property="og:title" content="Mharve Justine Eusebio · AI video ads">
-<meta property="og:description" content="Short form ads that stop the scroll, from the hook to the final cut.">
-<meta property="og:image" content="media/walkthrough.jpg">
-<meta name="theme-color" content="#14213D">
+<meta property="og:description" content="Ads that stop the scroll, from the hook to the final cut.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mjeusebio.github.io/">
+<meta property="og:image" content="https://mjeusebio.github.io/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#090401">
 <link rel="icon" type="image/png" href="images/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap">
-<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
-<style>
-  :root {
-    --navy: #14213D; --navy-2: #1A2A4C; --navy-3: #22355D; --cream: #F4EDE0; --coral: #FF6B5B; --coral-hi: #FF8475;
-    --line: rgba(244,237,224,.14); --line-d: rgba(20,33,61,.16);
-    --soft: rgba(244,237,224,.62); --soft-d: rgba(20,33,61,.62);
-    --display: "Boldonse", "Arial Black", sans-serif; --font: "Geist", system-ui, sans-serif; --mono: "Geist Mono", ui-monospace, monospace;
-    --out: cubic-bezier(0.23, 1, 0.32, 1); --io: cubic-bezier(0.77, 0, 0.175, 1);
-    color-scheme: dark;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--navy); color: var(--cream); font-family: var(--font); font-size: 18px; line-height: 1.35; letter-spacing: -0.01em; overflow-x: clip; -webkit-font-smoothing: antialiased; }
-  a { color: inherit; text-decoration: none; }
-  img, video { display: block; max-width: 100%; }
-
-  /* texture: soft light glows drifting behind everything, and a fine film grain over it */
-  .atmo { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-  .atmo span { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .55; will-change: transform; }
-  .atmo .g1 { width: 46vw; height: 46vw; right: -12vw; top: -14vw; background: rgba(255,107,91,.38); animation: g1 38s var(--io) infinite alternate; }
-  .atmo .g2 { width: 52vw; height: 52vw; left: -18vw; top: 34vh; background: rgba(78,108,196,.42); animation: g2 46s var(--io) infinite alternate; }
-  .atmo .g3 { width: 38vw; height: 38vw; right: 8vw; bottom: -18vw; background: rgba(255,107,91,.22); animation: g3 52s var(--io) infinite alternate; }
-  @keyframes g1 { to { transform: translate(-14vw, 22vh) scale(1.15); } }
-  @keyframes g2 { to { transform: translate(18vw, -16vh) scale(.9); } }
-  @keyframes g3 { to { transform: translate(-22vw, -12vh) scale(1.2); } }
-  .grain { position: fixed; inset: -50%; z-index: 90; pointer-events: none; opacity: .09; animation: grain 1.2s steps(6) infinite;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
-  @keyframes grain { 0% { transform: translate(0, 0); } 20% { transform: translate(-3%, 2%); } 40% { transform: translate(2%, -3%); } 60% { transform: translate(-2%, -1%); } 80% { transform: translate(3%, 3%); } 100% { transform: translate(0, 0); } }
-  button { font: inherit; color: inherit; }
-  :focus-visible { outline: 2px solid var(--coral); outline-offset: 4px; }
-  h1, h2, h3, h4, p { margin: 0; }
-  p { text-wrap: pretty; }
-
-  /* type: one wide display face for every heading, Geist for reading */
-  .d { font-family: var(--display); text-transform: uppercase; letter-spacing: -0.02em; line-height: 1.38; font-weight: 400; }
-  .d-hero { font-size: clamp(44px, 8.6vw, 132px); line-height: 1.3; letter-spacing: -0.025em; }
-  .d-xl { font-size: clamp(32px, 4.8vw, 68px); line-height: 1.4; }
-  .d-l { font-size: clamp(26px, 3.4vw, 48px); line-height: 1.45; }
-  .d-m { font-size: clamp(18px, 1.8vw, 24px); line-height: 1.5; }
-  .d-s { font-size: 15px; line-height: 1.6; }
-  .lead { font-size: 18px; line-height: 1.35; color: var(--soft); max-width: 46ch; }
-  .small { font-size: 14px; line-height: 1.4; }
-  .tiny { font-size: 12px; line-height: 1.35; letter-spacing: .02em; }
-  .mono { font-family: var(--mono); }
-  .soft { color: var(--soft); }
-  .coral { color: var(--coral); }
-
-  .wrap { max-width: 1320px; margin: 0 auto; padding-inline: 32px; }
-  section { padding-block: 120px; scroll-margin-top: 72px; }
-  .skip { position: absolute; left: 16px; top: -64px; z-index: 100; background: var(--coral); color: var(--navy); padding: 8px 12px; }
-  .skip:focus { top: 16px; }
-
-  /* square buttons with an arrow block, like the reference */
-  .btn { display: inline-flex; align-items: stretch; border: 0; cursor: pointer; background: var(--cream); color: var(--navy); font-family: var(--display); text-transform: uppercase; font-size: 13px; letter-spacing: -0.01em;
-    transition: transform 300ms var(--out); }
-  .btn span { padding: 16px 20px; display: flex; align-items: center; }
-  .btn i { display: grid; place-items: center; width: 52px; background: var(--coral); color: var(--navy); font-size: 18px; transition: background-color 300ms var(--out); }
-  .btn i::before { transition: transform 300ms var(--out); }
-  .btn:hover i::before { transform: translateX(4px); }
-  .btn:active { transform: translateY(1px); }
-  .btn.coral { background: var(--coral); }
-  .btn.coral i { background: var(--navy); color: var(--cream); }
-  .btn.navy { background: var(--navy); color: var(--cream); }
-  .link { display: inline-flex; align-items: center; gap: 8px; font-family: var(--display); text-transform: uppercase; font-size: 13px; border-bottom: 2px solid var(--coral); padding-bottom: 4px; }
-  .link:hover { color: var(--coral); }
-
-  /* ticker */
-  .ticker { background: var(--coral); color: var(--navy); overflow: hidden; height: 40px; display: flex; align-items: center; position: relative; z-index: 60; }
-  .ticker-row { display: flex; gap: 56px; width: max-content; animation: tick 40s linear infinite; padding-left: 56px; }
-  .ticker span { font-family: var(--display); text-transform: uppercase; font-size: 11px; white-space: nowrap; display: inline-flex; align-items: center; gap: 56px; }
-  .ticker span::after { content: ""; width: 8px; height: 8px; background: var(--navy); }
-  @keyframes tick { to { transform: translateX(-50%); } }
-
-  /* nav */
-  .nav { position: sticky; top: 0; z-index: 50; background: rgba(20,33,61,.82); backdrop-filter: blur(16px) saturate(1.3); -webkit-backdrop-filter: blur(16px) saturate(1.3); border-bottom: 1px solid var(--line); }
-  .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 72px; }
-  .brand { font-family: var(--display); font-size: 16px; text-transform: uppercase; letter-spacing: -0.02em; }
-  .brand b { color: var(--coral); font-weight: 400; }
-  .nav .links { display: flex; gap: 32px; font-size: 15px; color: var(--soft); }
-  .nav .links a { padding: 8px 0; border-bottom: 2px solid transparent; transition: color 300ms var(--out), border-color 300ms var(--out); }
-  .nav .links a:hover, .nav .links a[aria-current="true"] { color: var(--cream); border-color: var(--coral); }
-  .nav .btn span { padding: 12px 16px; } .nav .btn i { width: 44px; }
-  .burger { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: none; cursor: pointer; position: relative; }
-  .burger span { position: absolute; left: 13px; width: 18px; height: 2px; background: var(--cream); transition: transform 400ms var(--out); }
-  .burger span:first-child { transform: translateY(-4px); } .burger span:last-child { transform: translateY(4px); }
-  .menu-open .burger span:first-child { transform: rotate(45deg); } .menu-open .burger span:last-child { transform: rotate(-45deg); }
-  .panel { position: fixed; inset: 0; z-index: 40; background: var(--navy); display: grid; align-content: center; gap: 12px; padding: 112px 24px 48px;
-    opacity: 0; pointer-events: none; transition: opacity 400ms var(--out); }
-  .menu-open .panel { opacity: 1; pointer-events: auto; }
-  .panel a { opacity: 0; transform: translateY(24px); transition: opacity 400ms var(--out), transform 400ms var(--out); }
-  .menu-open .panel a { opacity: 1; transform: none; }
-
-  /* hero: giant headline with a tilted strip of reels running through it */
-  .hero { position: relative; padding-block: 72px 120px; overflow: hidden; }
-  .hero .d-hero { position: relative; z-index: 2; }
-  .hero .d-hero .c { color: var(--coral); }
-  .strip { position: absolute; z-index: 1; top: -160px; bottom: -160px; left: 71%; width: 230px; transform: rotate(11deg); overflow: hidden; pointer-events: none; }
-  .strip-col { display: grid; gap: 14px; animation: drop 46s linear infinite; }
-  .strip-col div { aspect-ratio: 9/16; overflow: hidden; background: var(--navy-2); }
-  .strip-col img, .strip-col video { width: 100%; height: 100%; object-fit: cover; }
-  @keyframes drop { from { transform: translateY(-50%); } to { transform: translateY(0); } }
-  .hero-foot { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 520px) auto; gap: 32px 64px; align-items: end; margin-top: 56px; }
-  .hero-foot .acts { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; }
-  .facts { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 48px; margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); }
-  .facts b { display: block; font-family: var(--display); font-size: 32px; line-height: 1.4; }
-
-  /* full width cream block, the reference's blue block */
-  .block { background: var(--cream); color: var(--navy); position: relative; overflow: hidden; text-align: center; padding-block: 120px; }
-  .block::before { content: ""; position: absolute; inset: 0; opacity: .5; pointer-events: none;
-    background-image: radial-gradient(circle, rgba(20,33,61,.09) 1.6px, transparent 1.9px); background-size: 14px 14px; }
-  .block .wrap { position: relative; display: grid; justify-items: center; gap: 40px; }
-  .block .d-xl { max-width: 1100px; }
-  .block .w { opacity: .22; transition: opacity 500ms var(--out); }
-  .block .w.on { opacity: 1; }
-  .block .w.hl.on { color: var(--coral); }
-
-  /* section heads */
-  .head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 24px 64px; align-items: end; margin-bottom: 56px; }
-  .head .lead { justify-self: end; }
-  .eyebrow { font-family: var(--mono); font-size: 13px; color: var(--coral); display: block; margin-bottom: 16px; }
-
-  /* work */
-  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
-  .filters button { border: 1px solid var(--line); background: none; color: var(--soft); padding: 10px 16px; cursor: pointer; font-family: var(--display); text-transform: uppercase; font-size: 11px;
-    transition: background-color 300ms var(--out), color 300ms var(--out), border-color 300ms var(--out); }
-  .filters button:hover { color: var(--cream); border-color: var(--cream); }
-  .filters button[aria-pressed="true"] { background: var(--cream); color: var(--navy); border-color: var(--cream); }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 48px 24px; }
-  .card { display: grid; gap: 16px; align-content: start; transition: opacity 500ms var(--out), transform 500ms var(--out); }
-  .card.enter { opacity: 0; transform: translateY(32px); }
-  .media { position: relative; aspect-ratio: 4/5; overflow: hidden; background: var(--navy-2); cursor: pointer; border: 0; padding: 0; width: 100%; }
-  .media img, .media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 300ms var(--out), transform 700ms var(--out); }
-  .media video { opacity: 0; }
-  .media.playing video { opacity: 1; }
-  .card:hover .media img, .card:hover .media video { transform: scale(1.04); }
-  .media .len { position: absolute; z-index: 2; right: 0; top: 0; padding: 6px 10px; background: var(--navy); color: var(--cream); }
-  .media .watch { position: absolute; z-index: 2; left: 0; bottom: 0; display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; background: var(--coral); color: var(--navy);
-    font-family: var(--display); text-transform: uppercase; font-size: 11px; transform: translateY(100%); transition: transform 400ms var(--out); }
-  .card:hover .media .watch, .media:focus-visible .watch { transform: none; }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .tags span { border: 1px solid var(--line); padding: 4px 8px; font-size: 12px; color: var(--soft); }
-  .vars { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-  .faces { display: flex; gap: 4px; }
-  .faces button { width: 34px; height: 34px; padding: 0; border: 2px solid transparent; background: var(--navy-2); cursor: pointer; overflow: hidden; transition: border-color 300ms var(--out), transform 300ms var(--out); }
-  .faces button img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; transform: scale(1.9); transform-origin: 50% 18%; }
-  .faces button:hover { transform: translateY(-3px); }
-  .faces button[aria-pressed="true"] { border-color: var(--coral); }
-  .hooks { display: flex; gap: 4px; }
-  .hooks button { border: 1px solid var(--line); background: none; padding: 6px 10px; cursor: pointer; color: var(--soft); font-size: 12px; transition: background-color 300ms var(--out), color 300ms var(--out); }
-  .hooks button[aria-pressed="true"] { background: var(--coral); border-color: var(--coral); color: var(--navy); }
-  .skel { aspect-ratio: 4/5; background: var(--navy-2); animation: pulse 1.6s var(--io) infinite; }
-  @keyframes pulse { 50% { opacity: .5; } }
-  .empty { grid-column: 1 / -1; padding: 48px; border: 1px solid var(--line); text-align: center; }
-
-  /* services: numbered rows */
-  .svc { border-top: 1px solid var(--line); }
-  .svc-row { display: grid; grid-template-columns: 64px minmax(0, 1fr) minmax(0, 420px); gap: 24px; align-items: center; padding-block: 36px; border-bottom: 1px solid var(--line); transition: background-color 400ms var(--out); }
-  .svc-row:hover { background: var(--navy-2); }
-  .svc-row .n { font-family: var(--mono); font-size: 13px; color: var(--coral); align-self: start; padding-top: 14px; }
-  .svc-row p { color: var(--soft); }
-
-  /* reels belt */
-  .belt { overflow: hidden; }
-  .belt + .belt { margin-top: 14px; }
-  .belt-row { display: flex; gap: 14px; width: max-content; animation: slide var(--d, 90s) linear infinite; }
-  .belt.rev .belt-row { animation-direction: reverse; }
-  .belt:hover .belt-row { animation-play-state: paused; }
-  @keyframes slide { to { transform: translateX(calc(-50% - 7px)); } }
-  .reel { position: relative; width: 190px; aspect-ratio: 9/16; overflow: hidden; background: var(--navy-2); border: 0; padding: 0; cursor: pointer; flex: 0 0 auto; text-align: left; }
-  .reel img, .reel video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .reel video { opacity: 0; transition: opacity 300ms var(--out); }
-  .reel:hover video { opacity: 1; }
-  .reel span { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 8px 10px; background: rgba(20,33,61,.86); font-size: 12px; transform: translateY(100%); transition: transform 300ms var(--out); }
-  .reel:hover span { transform: none; }
-
-  /* walkthrough */
-  .film { position: relative; aspect-ratio: 16/9; overflow: hidden; background: var(--navy-2); }
-  .film video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .film .big-play { position: absolute; left: 0; bottom: 0; z-index: 2; border: 0; padding: 0; cursor: pointer; background: none; }
-  .film.on .big-play { display: none; }
-  .steps { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); margin-top: 56px; }
-  .step { padding: 24px 24px 0 0; display: grid; gap: 10px; align-content: start; }
-  .step + .step { padding-left: 24px; border-left: 1px solid var(--line); }
-  .step .n { font-family: var(--mono); font-size: 13px; color: var(--coral); }
-  .step p { color: var(--soft); font-size: 15px; }
-
-  /* why grid (formats + teamwork) */
-  .why { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-  .why div { padding: 40px 32px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); display: grid; gap: 14px; align-content: start; transition: background-color 400ms var(--out); }
-  .why div:hover { background: var(--navy-2); }
-  .why p { color: var(--soft); font-size: 15px; }
-
-  /* workflow columns */
-  .wf { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-  .wf > div { border: 1px solid var(--line); padding: 32px; display: grid; gap: 16px; align-content: start; }
-  .wf > div.hl { border-color: var(--coral); }
-  .wf ol { list-style: none; margin: 0; padding: 0; counter-reset: w; }
-  .wf li { counter-increment: w; position: relative; padding: 14px 0 14px 40px; border-top: 1px solid var(--line); display: grid; gap: 4px; }
-  .wf li::before { content: "0" counter(w); position: absolute; left: 0; top: 16px; font: 500 12px/1 var(--mono); color: var(--coral); }
-  .wf li b { font-weight: 500; font-size: 16px; }
-  .wf li span { color: var(--soft); font-size: 14px; }
-  .wf li em { font-style: normal; justify-self: start; margin-top: 4px; padding: 2px 8px; border: 1px solid var(--line); font-size: 12px; }
-
-  /* tools */
-  .tools { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-  .chips span { padding: 8px 12px; border: 1px solid var(--line); font-size: 14px; }
-  .chips.hl span { border-color: var(--cream); }
-  .mytool { margin-top: 72px; background: var(--cream); color: var(--navy); padding: 56px; display: grid; gap: 24px; }
-  .mytool .feat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line-d); }
-  .mytool .feat div { padding: 24px 24px 0 0; display: grid; gap: 8px; }
-  .mytool .feat div + div { padding-left: 24px; border-left: 1px solid var(--line-d); }
-  .mytool p { color: var(--soft-d); }
-
-  /* photos */
-  .gal { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-  .pho { position: relative; aspect-ratio: 1; overflow: hidden; border: 0; padding: 0; background: var(--navy-2); cursor: zoom-in; }
-  .pho img { width: 100%; height: 100%; object-fit: cover; transition: transform 700ms var(--out); }
-  .pho:hover img { transform: scale(1.06); }
-
-  /* faq */
-  .faq { border-top: 1px solid var(--line); max-width: 960px; }
-  details { border-bottom: 1px solid var(--line); padding: 24px 0; }
-  summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-  summary::-webkit-details-marker { display: none; }
-  summary i { color: var(--coral); font-size: 22px; transition: transform 400ms var(--out); }
-  details[open] summary i { transform: rotate(45deg); }
-  details p { margin-top: 12px; color: var(--soft); max-width: 70ch; }
-
-  footer { border-top: 1px solid var(--line); padding-block: 40px; }
-  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; color: var(--soft); font-size: 14px; }
-  footer nav { display: flex; gap: 24px; flex-wrap: wrap; }
-  footer a:hover { color: var(--cream); }
-
-  /* dialogs */
-  dialog { border: 0; padding: 0; background: transparent; color: var(--cream); max-width: 100vw; max-height: 100svh; }
-  dialog::backdrop { background: rgba(10,16,32,.92); }
-  .player { display: grid; grid-template-columns: auto 340px; gap: 32px; align-items: start; padding: 24px; }
-  .player video { height: min(84svh, 860px); aspect-ratio: 9/16; background: #000; }
-  .player .side { display: grid; gap: 16px; padding-top: 8px; }
-  .x { position: fixed; top: 16px; right: 16px; width: 48px; height: 48px; border: 0; background: var(--coral); color: var(--navy); display: grid; place-items: center; cursor: pointer; font-size: 22px; z-index: 3; }
-  .viewer img { max-width: min(92vw, 1400px); max-height: 88svh; object-fit: contain; }
-  .viewer .nb { position: fixed; top: 50%; width: 48px; height: 48px; margin-top: -24px; border: 0; background: var(--cream); color: var(--navy); display: grid; place-items: center; cursor: pointer; font-size: 20px; }
-  .viewer .nb.p { left: 16px; } .viewer .nb.n { right: 16px; }
-
-  .rv { opacity: 0; transform: translateY(32px); transition: opacity 700ms var(--out), transform 700ms var(--out); transition-delay: var(--dl, 0ms); }
-  .rv.in { opacity: 1; transform: none; }
-
-  @media (max-width: 1000px) {
-    .head, .hero-foot { grid-template-columns: 1fr; } .head .lead { justify-self: start; }
-    .svc-row { grid-template-columns: 48px 1fr; } .svc-row p { grid-column: 2; }
-    .why, .wf { grid-template-columns: 1fr 1fr; }
-    .steps { grid-template-columns: 1fr 1fr; } .step:nth-child(3) { padding-left: 0; border-left: 0; }
-    .tools { grid-template-columns: 1fr; }
-    .player { grid-template-columns: 1fr; justify-items: center; } .player video { height: min(70svh, 720px); }
-    .strip { left: 66%; width: 180px; }
-  }
-  @media (max-width: 700px) {
-    .wrap { padding-inline: 16px; }
-    section, .block { padding-block: 80px; }
-    .nav .links, .nav .btn { display: none; } .burger { display: block; }
-    .strip { left: auto; right: -40px; width: 140px; opacity: .55; }
-    .why, .wf, .steps, .mytool .feat { grid-template-columns: 1fr; }
-    .step, .step + .step, .mytool .feat div, .mytool .feat div + div { padding-left: 0; border-left: 0; }
-    .gal { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-    .mytool { padding: 32px 20px; }
-    .reel { width: 140px; }
-    .facts { gap: 24px; }
-    .btn span { padding: 14px 14px; } .btn i { width: 44px; }
-  }
-  @media (hover: none) { .media .watch, .reel span { transform: none; } }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { animation: none !important; transition-property: opacity !important; }
-    .rv, .card.enter { transform: none; }
-    .block .w { opacity: 1; }
-  }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="preload" href="ads.json" as="fetch" crossorigin>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="atmo" aria-hidden="true"><span class="g1"></span><span class="g2"></span><span class="g3"></span></div>
-<div class="grain" aria-hidden="true"></div>
+<canvas id="light" aria-hidden="true"></canvas>
+<a class="skip" href="#work">Skip to the work</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M10.5 4.5 3 12l7.5 7.5 1.8-1.8-4.4-4.4H21v-2.6H7.9l4.4-4.4z"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="M13.5 4.5 21 12l-7.5 7.5-1.8-1.8 4.4-4.4H3v-2.6h13.1l-4.4-4.4z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5.3 3.5 6.7 6.7 6.7-6.7 1.8 1.8-6.7 6.7 6.7 6.7-1.8 1.8-6.7-6.7-6.7 6.7-1.8-1.8 6.7-6.7-6.7-6.7z"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9zM16 8.2v7.6a4.5 4.5 0 0 0 0-7.6zM16 3.6v2.3a7 7 0 0 1 0 12.2v2.3a9 9 0 0 0 0-16.8z"/></symbol>
+  <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9zM21.5 9.9l-1.4-1.4-2.1 2.1-2.1-2.1-1.4 1.4 2.1 2.1-2.1 2.1 1.4 1.4 2.1-2.1 2.1 2.1 1.4-1.4-2.1-2.1z"/></symbol>
+  <symbol id="big" viewBox="0 0 24 24"><path d="M4 4h7v2.5H6.5V11H4zM20 20h-7v-2.5h4.5V13H20z"/></symbol>
+</defs></svg>
 
-<div class="ticker" aria-hidden="true"><div class="ticker-row" id="ticker"></div></div>
 <header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top">MJ<b>.</b>Eusebio</a>
-    <nav class="links" aria-label="Sections"><a href="#work" data-s="work">Work</a><a href="#walkthrough" data-s="walkthrough">Walkthrough</a><a href="#services" data-s="services">Services</a><a href="#photos" data-s="photos">Photos</a><a href="#faq" data-s="faq">FAQ</a></nav>
-    <a class="btn" href="#contact"><span>Get in touch</span><i class="ph ph-arrow-right"></i></a>
-    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
-  </div>
+  <a class="brand" href="#top">MJ<b>.</b>Eusebio</a>
+  <nav aria-label="Sections"><a href="#work">Work</a><a href="#spend">Ad spend</a><a href="#services">Services</a><a href="#walkthrough">Process</a><a href="#photos">Photos</a><a href="#faq">FAQ</a></nav>
+  <a class="btn" href="#contact">Send a brief</a>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><i></i><i></i></button>
+  <div class="bar" id="bar"></div>
 </header>
-<div class="panel" id="panel" aria-hidden="true">
-  <a class="d d-l" href="#work">Work</a><a class="d d-l" href="#walkthrough">Walkthrough</a><a class="d d-l" href="#services">Services</a><a class="d d-l" href="#photos">Photos</a><a class="d d-l" href="#faq">FAQ</a><a class="d d-l coral" href="#contact">Contact</a>
-</div>
+<nav class="panel" id="panel" aria-label="Menu"><a href="#work">Work</a><a href="#spend">Ad spend</a><a href="#services">Services</a><a href="#walkthrough">Process</a><a href="#photos">Photos</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
 
-<main id="main">
-  <section class="hero" id="top">
-    <div class="strip" aria-hidden="true"><div class="strip-col" id="strip"></div></div>
-    <div class="wrap">
-      <h1 class="d d-hero">Ads that <span class="c">stop</span><br>the scroll</h1>
-      <div class="hero-foot">
-        <p class="lead">I make UGC avatar ads, recipe reels, Pixar style story ads and cinematic AI short films for brands. Every ad opens on a hook built for the first three seconds, and ships in several versions so you can test what wins.</p>
-        <div class="acts">
-          <a class="btn coral" href="#contact"><span>Send me your brief</span><i class="ph ph-arrow-right"></i></a>
-          <a class="link" href="#work">See the work <i class="ph ph-arrow-down"></i></a>
-        </div>
-      </div>
-      <div class="facts">
-        <div><b>300+</b><span class="small soft">Ads created</span></div>
-        <div><b>2+</b><span class="small soft">Years of professional AI work</span></div>
-        <div><b>9:16</b><span class="small soft">Vertical first</span></div>
-        <div><b>3</b><span class="small soft">Hooks to test per ad</span></div>
-      </div>
+<main>
+  <section class="hero" id="top" data-theme="dark">
+    <h1 class="d"><span>Ads that stop</span> <span>the scroll</span></h1>
+    <div class="ring-stage" id="ring-stage"><div class="ring" id="ring"></div></div>
+    <div class="hero-foot">
+      <p class="lead">I make AI drama ads, UGC avatar ads, 3D stories and song ads for brands. Every one opens on a hook built for the first three seconds.</p>
+      <div class="acts"><a class="btn" href="#contact">Send a brief</a><a class="btn line" href="#work"><span>See <span class="num" id="count">all the</span> ads</span></a></div>
     </div>
   </section>
 
-  <div class="block">
-    <div class="wrap">
-      <p class="d d-xl" id="tagline">Stop guessing which hook works. Start testing three of them.</p>
-      <a class="btn coral" href="#contact"><span>Get in touch</span><i class="ph ph-arrow-right"></i></a>
-    </div>
-  </div>
+  <section class="feat" id="featured" data-theme="light" aria-label="Featured ads">
+    <div class="titles" id="titles"><div></div></div>
+    <div id="panes"></div>
+  </section>
 
-  <section id="work" aria-labelledby="work-h">
-    <div class="wrap">
-      <div class="head">
-        <div class="rv"><span class="eyebrow">Selected work</span><h2 class="d d-xl" id="work-h">Recent ads</h2></div>
-        <p class="lead rv">Hover to watch the hook, click to watch with sound. Recipe reels switch between presenters, the UGC ad between its three hooks.</p>
-      </div>
-      <div class="filters rv" id="pills" role="group" aria-label="Filter ads"></div>
-      <div class="grid" id="grid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+  <section class="work" id="work" data-theme="dark" aria-labelledby="work-h">
+    <div class="head rv"><h2 class="d h2" id="work-h">Pick a style.<br>Press play.</h2>
+      <p class="lead">Swipe or drag through the row. Each ad plays with sound right where it sits, and most can switch between hooks or presenters.</p></div>
+    <div class="tools-row"><div class="filters" id="filters" role="group" aria-label="Filter ads"></div>
+      <button class="btn line" id="all" type="button" aria-pressed="false">Show as grid</button></div>
+    <div class="rail" id="rail" tabindex="0" role="region" aria-label="Ads, scroll sideways"></div>
+    <div class="rail-foot" id="rail-foot"><div class="track"><i id="track"></i></div>
+      <div class="rail-nav"><button class="round" id="prev" type="button" aria-label="Previous ads"><svg class="i"><use href="#left"/></svg></button><button class="round" id="next" type="button" aria-label="More ads"><svg class="i"><use href="#right"/></svg></button></div></div>
+  </section>
+
+  <section class="spend" id="spend" data-theme="light" aria-labelledby="spend-h">
+    <div class="head rv"><h2 class="d h2" id="spend-h">Trusted with<br>real budgets.</h2>
+      <p class="lead">Weekly ad spend from my four biggest weeks. Together they come to <strong class="num">$400,186</strong>.</p></div>
+    <div class="cols" id="cols"></div>
+    <div class="col-names"><span>Biggest week</span><span>Second</span><span>Third</span><span>Fourth</span></div>
+    <div class="month rv"><p class="d num" id="month" data-n="278396">$278,396</p><p class="lead">One company’s total ad spend in a single month.</p></div>
+  </section>
+
+  <section class="say" data-theme="dark"><p class="d" id="say">Stop guessing which hook works. Start testing three of them.</p></section>
+
+  <section class="svc" id="services" data-theme="light" aria-labelledby="svc-h">
+    <div class="head rv"><h2 class="d h2" id="svc-h">What I make</h2><p class="lead">Pick one to jump to those ads.</p></div>
+    <ol id="svc"></ol>
+  </section>
+
+  <section class="belts" data-theme="light" aria-label="Wall of every ad">
+    <div class="belt" id="b1"></div><div class="belt" id="b2"></div>
+  </section>
+
+  <section class="walk" id="walkthrough" data-theme="dark" aria-labelledby="wt-h">
+    <div class="head rv"><h2 class="d h2" id="wt-h">From brief<br>to three hooks</h2><p class="lead">One focus supplement ad, followed from the angle to three finished hooks in 1:12.</p></div>
+    <div class="monitor" id="monitor"><div class="tilt"><div class="film" id="film"><video id="film-v" src="media/walkthrough.mp4" poster="media/walkthrough.jpg" preload="none" playsinline></video>
+      <button class="btn" type="button" id="film-play"><svg class="i"><use href="#play"/></svg>Watch the walkthrough</button></div><div class="neck"></div><div class="foot"></div></div></div>
+    <ol class="steps rv">
+      <li><h3 class="d h3">Hook and script</h3><p>I write or sharpen the first three seconds and the story around it.</p></li>
+      <li><h3 class="d h3">Generate shots</h3><p>Characters, scenes and motion made with image and video models, kept consistent across shots.</p></li>
+      <li><h3 class="d h3">Edit and caption</h3><p>Pacing, captions, sound and color, cut to 9:16.</p></li>
+      <li><h3 class="d h3">Deliver variations</h3><p>Several hooks and lengths of the same ad, ready to test.</p></li>
+    </ol>
+  </section>
+
+  <section class="make" id="workflow" data-theme="light" aria-labelledby="wf-h">
+    <div class="head rv"><h2 class="d h2" id="wf-h">How each type<br>gets made</h2><p class="lead">Cut and exported for TikTok, Instagram Reels, Facebook Reels and YouTube Shorts.</p></div>
+    <div class="lanes rv">
+      <div><h3 class="d h3">AI avatar ads</h3><ol>
+        <li><b>Brief and opening hook</b><span>Product, audience and a hook for the first three seconds.</span><em>Claude</em></li>
+        <li><b>Script</b><span>Written to the brief, ending on a clear call to action.</span><em>Claude</em></li>
+        <li><b>Presenter and voiceover</b><span>A realistic AI presenter with lip sync and voice.</span><em>Higgsfield</em></li>
+        <li><b>Product b roll</b><span>Demo clips that back up what the presenter says.</span><em>Google Flow</em></li>
+        <li><b>Final cut</b><span>Cuts, captions, sound and the call to action.</span><em>Premiere Pro</em></li></ol></div>
+      <div><h3 class="d h3">3D and drama stories</h3><ol>
+        <li><b>Story and character brief</b><span>The problem and the product reveal, told in a few beats.</span><em>Claude</em></li>
+        <li><b>Look and scene prompts</b><span>One consistent style carried across every shot.</span><em>Adobe Firefly</em></li>
+        <li><b>Animate the shots</b><span>Several takes of each, keeping the strongest.</span><em>Google Flow, Higgsfield</em></li>
+        <li><b>Voice, sound and music</b><span>Voices and a soundtrack that fit the mood.</span><em>Premiere Pro</em></li>
+        <li><b>Color and export</b><span>Pacing, color polish and the final render.</span><em>Premiere Pro</em></li></ol></div>
+      <div><h3 class="d h3">Your raw footage</h3><ol>
+        <li><b>Review shots</b><span>Go through the footage and pick the strongest takes.</span></li>
+        <li><b>Plan hook, body and closer</b><span>What stops the scroll, what makes the point, what asks for the click.</span></li>
+        <li><b>Edit the video</b><span>Cut, pace, caption and add sound.</span><em>Premiere Pro</em></li>
+        <li><b>Review</b><span>Watch the full cut and fix pacing, captions and audio.</span></li>
+        <li><b>Export</b><span>Any aspect ratio, with the right specs for where it runs.</span></li></ol></div>
+    </div>
+    <div class="kit rv">
+      <div><span class="meta">Core stack</span><p>Claude, Google Flow, Premiere Pro, Photoshop, Lightroom, Adobe Firefly, Higgsfield</p></div>
+      <div><span class="meta">Models I switch between</span><p class="dim">Google Veo, Nano Banana, Kling, Runway Gen 4, Luma Ray, Sora 2, Seedance, FLUX, GPT Image, Topaz</p></div>
+    </div>
+    <div class="own rv">
+      <div><h3 class="d h2">I built my own ad tool</h3><p style="margin-top:16px;max-width:46ch">A full ad gets set up from one prompt instead of one scene at a time.</p></div>
+      <ul><li><b>Scene planning</b>Lay out and generate every scene of an ad together.</li><li><b>Avatar cast</b>Use several presenters or characters in the same ad.</li><li><b>Swappable settings</b>Change the background from scene to scene without restarting.</li></ul>
+    </div>
+    <div class="team rv">
+      <div><h3 class="d h3">Automation</h3><p>Zapier, Make and n8n move briefs, files, approvals and delivery, with webhooks and APIs where apps don’t connect.</p></div>
+      <div><h3 class="d h3">Your team’s setup</h3><p>Monday for tasks, Slack for updates and Frame.io for frame by frame feedback on cuts.</p></div>
+      <div><h3 class="d h3">Photo editing</h3><p>Retouching and color grading for product and portrait images in Photoshop and Lightroom.</p></div>
     </div>
   </section>
 
-  <section id="services" aria-labelledby="svc-h">
-    <div class="wrap">
-      <div class="head">
-        <div class="rv"><span class="eyebrow">What I make</span><h2 class="d d-xl" id="svc-h">Ways I can help</h2></div>
-        <p class="lead rv">Five kinds of work, all built for short form feeds and cut in several versions to test.</p>
-      </div>
-      <div class="svc rv">
-        <div class="svc-row"><span class="n">01</span><h3 class="d d-l">UGC AI avatar ads</h3><p>Realistic AI creators that talk to camera, with hook variations, captions, b roll and a clear call to action.</p></div>
-        <div class="svc-row"><span class="n">02</span><h3 class="d d-l">Recipe reels</h3><p>Healthy swap recipes told at the counter, with the presenter in every cooking shot and close b roll of each pour.</p></div>
-        <div class="svc-row"><span class="n">03</span><h3 class="d d-l">3D story ads</h3><p>Pixar style characters and organ cutaways that tell a problem to solution story in one video.</p></div>
-        <div class="svc-row"><span class="n">04</span><h3 class="d d-l">AI short films</h3><p>Live action look story ads built from several sets and scenes, edited like a real film.</p></div>
-        <div class="svc-row"><span class="n">05</span><h3 class="d d-l">Editing</h3><p>Video editing in Premiere Pro plus photo retouching, color grading and product or portrait cleanup in Photoshop and Lightroom.</p></div>
-      </div>
+  <section class="photos" id="photos" data-theme="dark" aria-labelledby="ph-h">
+    <div class="head rv"><h2 class="d h2" id="ph-h">Photo edits</h2><p class="lead">Retouching and color for product and portrait images. Open one to see it full size.</p></div>
+    <div class="gal" id="gal"></div>
+  </section>
+
+  <section class="faq" id="faq" data-theme="light" aria-labelledby="faq-h">
+    <h2 class="d h2 rv" id="faq-h">Before you send a brief</h2>
+    <div class="rv">
+      <details><summary class="d h3">Which platforms do you cut for?</summary><p>TikTok, Instagram Reels, Facebook Reels and YouTube Shorts, all vertical 9:16. Other ratios on request.</p></details>
+      <details><summary class="d h3">What do you need from me?</summary><p>Your product, who it is for and what you want people to do after watching. A script is welcome but not needed.</p></details>
+      <details><summary class="d h3">Do I get more than one version?</summary><p>Yes. Each ad ships with several hooks, and recipe reels can be made with several presenters, so you can test what wins.</p></details>
+      <details><summary class="d h3">Can you edit footage I already have?</summary><p>Yes. I review the raw clips, plan the hook, body and closer, then cut, caption and export the ad.</p></details>
+      <details><summary class="d h3">Which tools do you use?</summary><p>Claude, Google Flow, Higgsfield, Adobe Firefly, Premiere Pro, Photoshop and Lightroom, picking the model that suits each shot.</p></details>
     </div>
   </section>
 
-  <section id="more" aria-labelledby="more-h" style="padding-top:0">
-    <div class="wrap">
-      <div class="head">
-        <div class="rv"><span class="eyebrow">And many more</span><h2 class="d d-xl" id="more-h">300+ ads made</h2></div>
-        <p class="lead rv">A rolling wall of every public ad on this page, presenters and hooks included. Hover to preview, click to watch with sound.</p>
-      </div>
-    </div>
-    <div class="belt"><div class="belt-row" id="belt1" style="--d:95s"></div></div>
-    <div class="belt rev"><div class="belt-row" id="belt2" style="--d:115s"></div></div>
+  <section class="end" id="contact" data-theme="dark" aria-labelledby="end-h">
+    <h2 class="d" id="end-h">Send me the brief</h2>
+    <div><p class="lead">Tell me what you sell, who it is for and what you want the ad to do. I’ll reply with a hook idea and a plan for the first version.</p>
+      <div class="acts"><a class="btn" href="mailto:mjeusebio08@gmail.com">mjeusebio08@gmail.com</a><a class="btn line" href="https://www.linkedin.com/in/mharve-justine-p-eusebio-3242b7279/" target="_blank" rel="noopener">LinkedIn</a><a class="btn line" href="assets/Mharve-Eusebio-Resume.pdf" target="_blank" rel="noopener">Resume</a></div></div>
+    <footer><span>Mharve Justine Eusebio · Manila, Philippines · Remote</span><button type="button" id="still" aria-pressed="false">Pause moving pictures</button><a href="#top">Back to top</a></footer>
   </section>
-
-  <section id="walkthrough" aria-labelledby="wt-h">
-    <div class="wrap">
-      <div class="head">
-        <div class="rv"><span class="eyebrow">Workflow walkthrough</span><h2 class="d d-xl" id="wt-h">From brief<br>to three hooks</h2></div>
-        <p class="lead rv">A focus supplement UGC ad, followed from the angle to three finished hooks in one minute.</p>
-      </div>
-      <div class="film rv" id="film">
-        <video id="film-v" src="media/walkthrough.mp4" poster="media/walkthrough.jpg" preload="none" playsinline controls></video>
-        <button class="big-play" type="button" id="film-play" aria-label="Play the workflow walkthrough"><span class="btn coral"><span>Watch the walkthrough · 1:12</span><i class="ph-fill ph-play"></i></span></button>
-      </div>
-      <div class="steps rv">
-        <div class="step"><span class="n">01</span><h3 class="d d-m">Hook and script</h3><p>I write or sharpen the first three seconds and the story around it.</p></div>
-        <div class="step"><span class="n">02</span><h3 class="d d-m">Generate shots</h3><p>Characters, scenes and motion made with image and video models, kept consistent across shots.</p></div>
-        <div class="step"><span class="n">03</span><h3 class="d d-m">Edit and caption</h3><p>Pacing, captions, sound and color, cut to 9:16.</p></div>
-        <div class="step"><span class="n">04</span><h3 class="d d-m">Deliver variations</h3><p>Several hooks and lengths of the same ad, ready to test.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="why" aria-labelledby="why-h" style="padding-top:0">
-    <div class="wrap">
-      <div class="head">
-        <div class="rv"><span class="eyebrow">Formats and teamwork</span><h2 class="d d-xl" id="why-h">Made for<br>short form feeds</h2></div>
-        <p class="lead rv">Cut and exported for TikTok, Instagram Reels, Facebook Reels and YouTube Shorts, and delivered inside your team's own setup.</p>
-      </div>
-      <div class="why rv">
-        <div><h3 class="d d-s">AI avatar ads</h3><p>Realistic AI presenters with a hook in the first three seconds, a clear demo and a call to action.</p></div>
-        <div><h3 class="d d-s">Pixar style 3D</h3><p>Animated characters and story led ads that keep people watching to the end.</p></div>
-        <div><h3 class="d d-s">Every feed</h3><p>Cut and exported for TikTok, Instagram Reels, Facebook Reels and YouTube Shorts.</p></div>
-        <div><h3 class="d d-s">Photo editing</h3><p>Retouching and color grading for product and portrait images in Photoshop and Lightroom.</p></div>
-        <div><h3 class="d d-s">Zapier, Make and n8n</h3><p>I connect the tools around the ad so briefs, files, approvals and delivery run on their own, with webhooks and APIs where apps don&rsquo;t connect out of the box.</p></div>
-        <div><h3 class="d d-s">Monday, Slack and Frame.io</h3><p>I work inside your team&rsquo;s setup: tracking tasks, sharing updates and collecting frame by frame feedback on cuts.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="workflow" aria-labelledby="wf-h" style="padding-top:0">
-    <div class="wrap">
-      <div class="head">
-        <div class="rv"><span class="eyebrow">Workflow</span><h2 class="d d-xl" id="wf-h">How each ad<br>type gets made</h2></div>
-      </div>
-      <div class="wf">
-        <div class="hl rv"><span class="eyebrow" style="margin:0">UGC</span><h3 class="d d-m">AI avatar ads</h3><ol>
-          <li><b>Brief and opening hook</b><span>Product, audience and a hook for the first three seconds.</span><em>Claude</em></li>
-          <li><b>Script</b><span>Written to the brief, ending on a clear call to action.</span><em>Claude</em></li>
-          <li><b>Presenter and voiceover</b><span>A realistic AI presenter with lip sync and voice.</span><em>Higgsfield</em></li>
-          <li><b>Product b roll</b><span>Demo clips that back up what the presenter says.</span><em>Google Flow</em></li>
-          <li><b>Final cut</b><span>Cuts, captions, sound and the call to action, framed in 9:16.</span><em>Premiere Pro</em></li>
-        </ol></div>
-        <div class="rv" style="--dl:100ms"><span class="eyebrow" style="margin:0">Animation</span><h3 class="d d-m">Pixar style story ads</h3><ol>
-          <li><b>Story and character brief</b><span>The problem and the product reveal, told in a few beats.</span><em>Claude</em></li>
-          <li><b>Look and scene prompts</b><span>One consistent 3D style carried across every shot.</span><em>Adobe Firefly</em></li>
-          <li><b>Animate the shots</b><span>Generate several takes of each and keep the strongest.</span><em>Google Flow · Higgsfield</em></li>
-          <li><b>Voice, sound and music</b><span>Voiceover and a soundtrack that fits the mood.</span><em>Premiere Pro</em></li>
-          <li><b>Color and export</b><span>Pacing, color polish and the final render.</span><em>Premiere Pro</em></li>
-        </ol></div>
-        <div class="rv" style="--dl:200ms"><span class="eyebrow" style="margin:0">Raw footage</span><h3 class="d d-m">Raw assets to edited ads</h3><ol>
-          <li><b>Review shots</b><span>Go through the raw footage and pick the strongest takes.</span></li>
-          <li><b>Plan hook, body and closer</b><span>A hook that stops the scroll, a body that makes the point and a closer with the call to action.</span><em>AI assisted</em></li>
-          <li><b>Edit the video</b><span>Cut, pace, caption and add sound to build the ad.</span><em>Premiere Pro</em></li>
-          <li><b>Review</b><span>Watch the full cut and fix pacing, captions and audio.</span></li>
-          <li><b>Export</b><span>Render in any aspect ratio, with the right specs for wherever the ad will run.</span><em>Final delivery</em></li>
-        </ol></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="tools" aria-labelledby="tl-h" style="padding-top:0">
-    <div class="wrap">
-      <div class="head">
-        <div class="rv"><span class="eyebrow">Toolkit</span><h2 class="d d-xl" id="tl-h">Stack and models</h2></div>
-        <p class="lead rv">Higgsfield and Adobe Firefly both let me switch between several video and image models in one workspace, so I pick the model that suits each shot.</p>
-      </div>
-      <div class="tools rv">
-        <div><span class="small soft">Core stack</span><div class="chips hl" id="tools-core"></div></div>
-        <div><span class="small soft">Partner models in Firefly and Higgsfield</span><div class="chips soft" id="tools-models"></div></div>
-      </div>
-      <div class="mytool rv">
-        <span class="eyebrow" style="margin:0">In house tool</span>
-        <h3 class="d d-l">A tool I built<br>to ship ads faster</h3>
-        <p style="max-width:56ch">I made a custom tool for my own workflow, so a full ad can be set up from one prompt instead of building it one scene at a time.</p>
-        <div class="feat">
-          <div><h4 class="d d-s">Scene planning</h4><p class="small">Lay out and generate every scene of an ad together.</p></div>
-          <div><h4 class="d d-s">Avatar cast</h4><p class="small">Use several presenters or characters in the same ad.</p></div>
-          <div><h4 class="d d-s">Swappable settings</h4><p class="small">Change the background from scene to scene without restarting.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="photos" aria-labelledby="ph-h" style="padding-top:0">
-    <div class="wrap">
-      <div class="head">
-        <div class="rv"><span class="eyebrow">Photo portfolio</span><h2 class="d d-xl" id="ph-h">Photo edits</h2></div>
-        <p class="lead rv">Retouching and color for product and portrait images. Click a photo to see it full size.</p>
-      </div>
-      <div class="gal rv" id="gal"></div>
-    </div>
-  </section>
-
-  <section id="faq" aria-labelledby="faq-h" style="padding-top:0">
-    <div class="wrap">
-      <div class="head"><div class="rv"><span class="eyebrow">Questions</span><h2 class="d d-xl" id="faq-h">Before you<br>send a brief</h2></div></div>
-      <div class="faq rv">
-        <details><summary class="d d-s">Which platforms do you cut for? <i class="ph ph-plus"></i></summary><p>TikTok, Instagram Reels, Facebook Reels and YouTube Shorts, all vertical 9:16. Other ratios on request.</p></details>
-        <details><summary class="d d-s">What do you need from me? <i class="ph ph-plus"></i></summary><p>Your product, who it is for and what you want people to do after watching. A script is welcome but not needed.</p></details>
-        <details><summary class="d d-s">Do I get more than one version? <i class="ph ph-plus"></i></summary><p>Yes. Each ad ships with several hooks, and recipe reels can be made with several presenters, so you can test what wins.</p></details>
-        <details><summary class="d d-s">Can you edit footage I already have? <i class="ph ph-plus"></i></summary><p>Yes. I review the raw clips, plan the hook, body and closer, then cut, caption and export the ad.</p></details>
-        <details><summary class="d d-s">Which tools do you use? <i class="ph ph-plus"></i></summary><p>Claude, Google Flow, Higgsfield, Adobe Firefly, Premiere Pro, Photoshop and Lightroom, picking the model that suits each shot.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <div class="block" id="contact">
-    <div class="wrap">
-      <span class="eyebrow" style="margin:0">Contact</span>
-      <h2 class="d d-xl">Got a product?<br>Send me the brief.</h2>
-      <p style="max-width:52ch;color:rgba(20,33,61,.7)">Tell me what you sell, who it is for and what you want the ad to do. I&rsquo;ll reply with a hook idea and a plan for the first version.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center">
-        <a class="btn coral" href="mailto:mjeusebio08@gmail.com"><span>mjeusebio08@gmail.com</span><i class="ph ph-arrow-right"></i></a>
-        <a class="btn navy" href="https://www.linkedin.com/in/mharve-justine-p-eusebio-3242b7279/" target="_blank" rel="noopener"><span>LinkedIn</span><i class="ph ph-arrow-up-right"></i></a>
-        <a class="btn navy" href="assets/Mharve-Eusebio-Resume.pdf" target="_blank" rel="noopener"><span>Resume</span><i class="ph ph-download-simple"></i></a>
-      </div>
-    </div>
-  </div>
 </main>
-<footer><div class="wrap"><span>Mharve Justine Eusebio · Manila, Philippines · Remote</span><nav><a href="#top">Back to top</a><a href="#work">Work</a><a href="#contact">Contact</a></nav></div></footer>
 
-<dialog id="player" aria-label="Video player">
-  <button class="x" type="button" data-close aria-label="Close"><i class="ph ph-x"></i></button>
-  <div class="player">
-    <video id="pv" controls playsinline preload="metadata"></video>
-    <div class="side">
-      <span class="eyebrow" id="p-type" style="margin:0"></span>
-      <h3 class="d d-l" id="p-title"></h3>
-      <p class="soft" id="p-about"></p>
-      <div id="p-vars"></div>
-    </div>
-  </div>
+<div class="float" id="float" aria-hidden="true"></div>
+
+<dialog id="player" aria-labelledby="p-title">
+  <button class="round x" type="button" data-close aria-label="Close"><svg class="i"><use href="#close"/></svg></button>
+  <div class="play"><div class="screen"><video id="pv" controls playsinline></video></div>
+    <div class="info"><span class="meta" id="p-type"></span><h2 class="d" id="p-title"></h2><p class="lead" id="p-about"></p><div class="vars" id="p-vars"></div>
+      <div class="nx"><button class="btn line" type="button" id="p-prev"><svg class="i"><use href="#left"/></svg>Previous</button><button class="btn line" type="button" id="p-next">Next<svg class="i"><use href="#right"/></svg></button></div></div></div>
 </dialog>
-<dialog id="viewer" class="viewer" aria-label="Photo viewer">
-  <button class="x" type="button" data-close aria-label="Close"><i class="ph ph-x"></i></button>
-  <button class="nb p" type="button" aria-label="Previous photo"><i class="ph ph-caret-left"></i></button>
-  <img id="vimg" alt="">
-  <button class="nb n" type="button" aria-label="Next photo"><i class="ph ph-caret-right"></i></button>
+<dialog id="viewer" aria-label="Photo viewer">
+  <button class="round x" type="button" data-close aria-label="Close"><svg class="i"><use href="#close"/></svg></button>
+  <div class="view"><img id="vimg" alt=""><div class="nx"><button class="round" type="button" id="v-prev" aria-label="Previous photo"><svg class="i"><use href="#left"/></svg></button><button class="round" type="button" id="v-next" aria-label="Next photo"><svg class="i"><use href="#right"/></svg></button></div></div>
 </dialog>
-
-<script>
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const fmt = s => Math.floor(s / 60) + ":" + String(Math.round(s % 60)).padStart(2, "0");
-  const KINDS = [["all", "All"], ["recipe", "Recipe reels"], ["ugc", "UGC ads"], ["3d", "3D animated"], ["film", "AI short films"]];
-  const KIND_TAG = { recipe: "Recipe reel", ugc: "UGC", "3d": "3D animation", film: "Short film" };
-  const CORE = ["Claude", "Google Flow", "Premiere Pro", "Photoshop", "Lightroom", "Adobe Firefly", "Higgsfield"];
-  const MODELS = ["Google Veo", "Nano Banana", "Kling", "Runway Gen 4", "Luma Ray", "Sora 2", "Seedance", "FLUX", "GPT Image", "Topaz"];
-  document.getElementById("tools-core").innerHTML = CORE.map(t => `<span>${t}</span>`).join("");
-  document.getElementById("tools-models").innerHTML = MODELS.map(t => `<span>${t}</span>`).join("");
-  const TICK = ["New: watch one ad go from the angle to three hooks", "300+ ads created", "Taking new briefs", "UGC, recipe reels, 3D and AI short films", "Manila, working remote", "Every ad ships with several hooks"];
-  document.getElementById("ticker").innerHTML = TICK.concat(TICK).map(t => `<span>${t}</span>`).join("");
-
-  const PHOTOS = Array.from({ length: 12 }, (_, i) => `images/photos/photo-${String(i + 1).padStart(2, "0")}.jpg`);
-  document.getElementById("gal").innerHTML = PHOTOS.map((p, i) => `<button class="pho" type="button" data-i="${i}" aria-label="Open photo ${i + 1}"><img src="${p}" alt="Photo edit ${i + 1}" loading="lazy"></button>`).join("");
-
-  let ADS = [];
-  const grid = document.getElementById("grid"), pills = document.getElementById("pills"), pick = {};
-  const variant = a => a.variants.find(v => v.key === pick[a.id]) || a.variants[0];
-  function card(a, i) {
-    const v = variant(a);
-    const vars = a.variants.length < 2 ? "" : a.switch === "Presenter"
-      ? `<div class="faces">${a.variants.map(x => `<button type="button" data-k="${x.key}" aria-pressed="${x.key === v.key}" aria-label="Watch ${esc(x.label)}'s version" title="${esc(x.label)}"><img src="${x.poster}" alt=""></button>`).join("")}</div><span class="small soft who">${esc(v.label)}</span>`
-      : `<div class="hooks">${a.variants.map(x => `<button type="button" data-k="${x.key}" aria-pressed="${x.key === v.key}">${esc(x.label)}</button>`).join("")}</div>`;
-    const tags = [KIND_TAG[a.kind], ...(a.tags || []), a.platform, a.variants.length > 1 ? `${a.variants.length} ${a.switch === "Presenter" ? "presenters" : "hooks"}` : ""].filter(Boolean);
-    return `<article class="card enter" data-id="${a.id}" style="transition-delay:${Math.min(i, 6) * 60}ms">
-      <button class="media" type="button" aria-label="Watch ${esc(a.title)} with sound">
-        <img src="${v.poster}" alt="${esc(a.title)}" loading="lazy">
-        <video muted loop playsinline preload="none" src="${v.prev}"></video>
-        <span class="len tiny mono">${fmt(v.length)}</span>
-        <span class="watch">Watch with sound <i class="ph-fill ph-speaker-high"></i></span>
-      </button>
-      <h3 class="d d-s">${esc(a.title)}</h3>
-      <div class="tags">${tags.map(t => `<span>${esc(t)}</span>`).join("")}</div>
-      <p class="small soft">${esc(a.about)}</p>
-      ${vars ? `<div class="vars">${vars}</div>` : ""}
-    </article>`;
-  }
-  function render(f) {
-    const list = ADS.filter(a => f === "all" || a.kind === f);
-    grid.innerHTML = list.length ? list.map(card).join("") : `<div class="empty soft">No ads in this group yet. Try All.</div>`;
-    requestAnimationFrame(() => requestAnimationFrame(() => grid.querySelectorAll(".card").forEach(c => c.classList.remove("enter"))));
-    grid.querySelectorAll(".media").forEach(m => {
-      const vid = m.querySelector("video");
-      m.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") { m.classList.add("playing"); vid.currentTime = 0; vid.play().catch(() => {}); } });
-      m.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") { m.classList.remove("playing"); vid.pause(); } });
-      m.addEventListener("click", () => openPlayer(m.closest(".card").dataset.id));
-    });
-  }
-  pills.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
-    pills.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); render(b.dataset.f); });
-  grid.addEventListener("click", e => { const b = e.target.closest(".vars button"); if (!b) return;
-    const c = b.closest(".card"), a = ADS.find(x => x.id === c.dataset.id); pick[a.id] = b.dataset.k;
-    const v = variant(a), m = c.querySelector(".media"), img = m.querySelector("img"), vid = m.querySelector("video");
-    c.querySelectorAll(".vars button").forEach(x => x.setAttribute("aria-pressed", x === b));
-    const who = c.querySelector(".who"); if (who) who.textContent = v.label;
-    img.style.opacity = 0; setTimeout(() => { img.src = v.poster; img.style.opacity = 1; }, 200);
-    vid.src = v.prev; m.classList.add("playing"); vid.play().catch(() => {});
-    m.querySelector(".len").textContent = fmt(v.length); });
-
-  const dlg = document.getElementById("player"), pv = document.getElementById("pv");
-  function openPlayer(id, key) {
-    const a = ADS.find(x => x.id === id); if (!a) return;
-    if (key) pick[a.id] = key;
-    const v = variant(a);
-    document.getElementById("p-type").textContent = a.type;
-    document.getElementById("p-title").textContent = a.title;
-    document.getElementById("p-about").textContent = a.about;
-    document.getElementById("p-vars").innerHTML = a.variants.length < 2 ? "" :
-      `<span class="small soft">${esc(a.switch)}</span><div class="hooks" style="flex-wrap:wrap;margin-top:8px">${a.variants.map(x => `<button type="button" data-k="${x.key}" aria-pressed="${x.key === v.key}">${esc(x.label)}</button>`).join("")}</div>`;
-    pv.poster = v.poster; pv.src = v.watch;
-    if (!dlg.open) dlg.showModal();
-    pv.play().catch(() => {});
-    dlg.dataset.id = a.id;
-  }
-  document.getElementById("p-vars").addEventListener("click", e => { const b = e.target.closest("button"); if (b) openPlayer(dlg.dataset.id, b.dataset.k); });
-  dlg.addEventListener("close", () => { pv.pause(); pv.removeAttribute("src"); pv.load(); });
-
-  function fill() {
-    const all = ADS.flatMap(a => a.variants.map(v => ({ a, v })));
-    const s = all.filter((x, i) => i % 2 === 0);
-    document.getElementById("strip").innerHTML = s.concat(s).map(({ v }, i) =>
-      `<div>${i < 6 && !reduce ? `<video muted loop playsinline autoplay preload="metadata" poster="${v.poster}" src="${v.prev}"></video>` : `<img src="${v.poster}" alt="" loading="lazy">`}</div>`).join("");
-    const reel = ({ a, v }) => `<button class="reel" type="button" data-id="${a.id}" data-k="${v.key}" aria-label="Watch ${esc(a.title)}${v.label ? ", " + esc(v.label) : ""}">
-      <img src="${v.poster}" alt="" loading="lazy"><video muted loop playsinline preload="none" src="${v.prev}"></video><span>${esc(a.title)}${v.label ? " · " + esc(v.label) : ""}</span></button>`;
-    const half = Math.ceil(all.length / 2), r1 = all.slice(0, half), r2 = all.slice(half).reverse();
-    document.getElementById("belt1").innerHTML = r1.concat(r1).map(reel).join("");
-    document.getElementById("belt2").innerHTML = r2.concat(r2).map(reel).join("");
-    document.querySelectorAll(".reel").forEach(r => {
-      const vid = r.querySelector("video");
-      r.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") vid.play().catch(() => {}); });
-      r.addEventListener("pointerleave", () => vid.pause());
-      r.addEventListener("click", () => openPlayer(r.dataset.id, r.dataset.k));
-    });
-  }
-  fetch("ads.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
-    ADS = d.ads;
-    const present = new Set(ADS.map(a => a.kind));
-    pills.innerHTML = KINDS.filter(k => k[0] === "all" || present.has(k[0])).map((k, i) => `<button type="button" data-f="${k[0]}" aria-pressed="${!i}">${k[1]}</button>`).join("");
-    render("all"); fill();
-  }).catch(() => { grid.innerHTML = `<div class="empty soft">The work list didn't load. Refresh the page to try again.</div>`; });
-
-  const film = document.getElementById("film"), fv = document.getElementById("film-v");
-  document.getElementById("film-play").addEventListener("click", () => { film.classList.add("on"); fv.play().catch(() => {}); });
-
-  const viewer = document.getElementById("viewer"), vimg = document.getElementById("vimg"); let pi = 0;
-  const showP = n => { pi = (n + PHOTOS.length) % PHOTOS.length; vimg.src = PHOTOS[pi]; vimg.alt = "Photo edit " + (pi + 1); };
-  document.getElementById("gal").addEventListener("click", e => { const b = e.target.closest(".pho"); if (!b) return; showP(+b.dataset.i); viewer.showModal(); });
-  viewer.querySelector(".p").addEventListener("click", () => showP(pi - 1));
-  viewer.querySelector(".n").addEventListener("click", () => showP(pi + 1));
-  viewer.addEventListener("keydown", e => { if (e.key === "ArrowLeft") showP(pi - 1); if (e.key === "ArrowRight") showP(pi + 1); });
-  document.querySelectorAll("dialog").forEach(d => d.addEventListener("click", e => { if (e.target === d || e.target.closest("[data-close]")) d.close(); }));
-
-  const once = (sel, fn, opt) => { if (!("IntersectionObserver" in window)) { document.querySelectorAll(sel).forEach(fn); return; }
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { fn(e.target); io.unobserve(e.target); } }), opt); document.querySelectorAll(sel).forEach(el => io.observe(el)); };
-  once(".rv", el => el.classList.add("in"), { threshold: 0.1 });
-  const navLinks = [...document.querySelectorAll(".nav .links a")];
-  if ("IntersectionObserver" in window) { const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) navLinks.forEach(a => a.setAttribute("aria-current", a.dataset.s === e.target.id)); }), { rootMargin: "-45% 0px -50% 0px" });
-    ["work", "walkthrough", "services", "photos", "faq"].forEach(id => so.observe(document.getElementById(id))); }
-
-  const tg = document.getElementById("tagline");
-  tg.innerHTML = tg.textContent.split(" ").map(w => `<span class="w${/^(testing|three)/.test(w) ? " hl" : ""}">${w}</span>`).join(" ");
-  const words = [...tg.querySelectorAll(".w")]; let ticking = false;
-  const light = () => { ticking = false; const line = innerHeight * 0.7; words.forEach(w => w.classList.toggle("on", w.getBoundingClientRect().top < line)); };
-  if (!reduce) { addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(light); } }, { passive: true }); light(); }
-
-  const burger = document.getElementById("burger"), panel = document.getElementById("panel");
-  const setMenu = open => { document.body.classList.toggle("menu-open", open); burger.setAttribute("aria-expanded", open); burger.setAttribute("aria-label", open ? "Close menu" : "Open menu"); panel.setAttribute("aria-hidden", !open);
-    [...panel.children].forEach((a, i) => a.style.transitionDelay = open ? Math.min(i * 60, 400) + "ms" : "0ms"); };
-  burger.addEventListener("click", () => setMenu(!document.body.classList.contains("menu-open")));
-  panel.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
-</script>
+<script type="module" src="js/site.js"></script>
 </body>
 </html>
