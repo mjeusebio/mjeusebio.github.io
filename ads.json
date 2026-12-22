@@ -1,6 +1,94 @@
 {
  "ads": [
   {
+   "id": "grill-master",
+   "title": "Four plates of shrimp",
+   "type": "Cooking show skit",
+   "kind": "drama",
+   "hook": "Three of these four shrimp plates are going in the trash.",
+   "about": "A cooking contest where the head chef's praise always turns. Three plates of shrimp fail on camera, and the fourth cook explains the product just by answering his questions.",
+   "date": "2026-12-22",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/grill-master__main.mp4",
+     "prev": "/portfolio-media/prev/grill-master__main.mp4",
+     "poster": "/portfolio-media/poster/grill-master__main.jpg",
+     "length": 112.0
+    }
+   ]
+  },
+  {
+   "id": "coal-villain",
+   "title": "The monster under the grill",
+   "type": "3D villain ad",
+   "kind": "3d",
+   "hook": "Your husband keeps wrapping his vegetables in foil.",
+   "about": "A lump of burning coal brags about ruining every barbecue, until a grill basket shows up. The villain tells the whole story and begs you not to click.",
+   "date": "2026-12-22",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/coal-villain__main.mp4",
+     "prev": "/portfolio-media/prev/coal-villain__main.mp4",
+     "poster": "/portfolio-media/poster/coal-villain__main.jpg",
+     "length": 143.2
+    }
+   ]
+  },
+  {
+   "id": "airport-dog",
+   "title": "The K9 sat down",
+   "type": "Holiday skit ad",
+   "kind": "drama",
+   "hook": "This dog only sits like that when someone's hiding something.",
+   "about": "Airport security pulls a man out of line and finds nine grill baskets in his bag. A Christmas offer played as a small comedy, with a crowd filming.",
+   "date": "2026-12-22",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/airport-dog__main.mp4",
+     "prev": "/portfolio-media/prev/airport-dog__main.mp4",
+     "poster": "/portfolio-media/poster/airport-dog__main.jpg",
+     "length": 65.3
+    }
+   ]
+  },
+  {
+   "id": "brick-apology",
+   "title": "A public apology",
+   "type": "Toy brick 3D ad",
+   "kind": "3d",
+   "hook": "This is an official apology.",
+   "about": "A fake public apology told in a world of toy bricks. Every confession turns out to be a selling point, and the one lie is the price.",
+   "date": "2026-12-22",
+   "switch": "",
+   "platform": "",
+   "tags": [],
+   "variants": [
+    {
+     "key": "main",
+     "label": "",
+     "watch": "/portfolio-media/watch/brick-apology__main.mp4",
+     "prev": "/portfolio-media/prev/brick-apology__main.mp4",
+     "poster": "/portfolio-media/poster/brick-apology__main.jpg",
+     "length": 52.2
+    }
+   ]
+  },
+  {
    "id": "skeleton-timeline",
    "title": "The 30 day skeleton song",
    "type": "3D song ad",
@@ -18,7 +106,7 @@
      "watch": "/portfolio-media/watch/skeleton-timeline__h1.mp4",
      "prev": "/portfolio-media/prev/skeleton-timeline__h1.mp4",
      "poster": "/portfolio-media/poster/skeleton-timeline__h1.jpg",
-     "length": 103.4
+     "length": 118.4
     },
     {
      "key": "h2",
